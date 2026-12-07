@@ -1,0 +1,17 @@
+target,metric,n_replicates,mean,sd,minimum,maximum,estimate,interpretation
+Next-generation ELC,redundancy_bits,50,0.023780180950414908,0.0024010540686142936,0.017765710837345,0.0289876311291305,Redundancy,Gaussian approximation
+"Phenotype (0,0)",redundancy_bits,50,0.008937990244264766,0.0010619292944660291,0.0067413545589901,0.0113534699216265,Redundancy,Gaussian approximation
+Next-generation ELC,unique_source_1_bits,50,0.1786047087901388,0.00511579500951573,0.1680523341471658,0.1911855667787546,Unique epigenetic,Gaussian approximation
+"Phenotype (0,0)",unique_source_1_bits,50,0.0069360811271959545,0.001693425712508202,0.0025665376021231,0.0106615014292807,Unique epigenetic,Gaussian approximation
+Next-generation ELC,unique_source_2_bits,50,0.13092024396926422,0.004333049018594067,0.1220404381258266,0.1409988796973583,Unique ecological,Gaussian approximation
+"Phenotype (0,0)",unique_source_2_bits,50,2.716507574440641e-15,1.8421526922049495e-15,0.0,6.407201158520337e-15,Unique ecological,Gaussian approximation
+Next-generation ELC,synergy_bits,50,0.03447144525424948,0.0025910024030481598,0.0280745898153686,0.0396260901920669,Synergy,Gaussian approximation
+"Phenotype (0,0)",synergy_bits,50,0.0117354147304709,0.0012520824993989678,0.0094828128002112,0.014569122371825,Synergy,Gaussian approximation
+Next-generation ELC,matched_joint_information_bits,50,0.36777657896406757,0.006996671250838212,0.3536319189072994,0.385383748815036,Joint information (Gaussian PID),Gaussian approximation
+"Phenotype (0,0)",matched_joint_information_bits,50,0.027609486101934432,0.0018142017835410251,0.023807818204368,0.0309883473774243,Joint information (Gaussian PID),Gaussian approximation
+Next-generation ELC,pid_synergy_minus_redundancy,50,0.010691264303834512,0.0011377921803593055,0.0081463562076715,0.0135058511985938,Synergy minus redundancy,Gaussian approximation
+"Phenotype (0,0)",pid_synergy_minus_redundancy,50,0.002797424486206088,0.00028328166012192633,0.0023116372975819,0.0035831509169865,Synergy minus redundancy,Gaussian approximation
+Next-generation ELC,gaussian_kwii,50,0.01069126430384929,0.0011377921803343558,0.0081463562076235,0.0135058511986206,Matched Gaussian KWII,Gaussian approximation
+"Phenotype (0,0)",gaussian_kwii,50,0.0027974244862082197,0.0002832816601110149,0.0023116372975314,0.0035831509168694,Matched Gaussian KWII,Gaussian approximation
+Next-generation ELC,heldout_kwii,50,0.01049218046839372,0.0011893226545297,0.0072808175615336,0.013480044295766,Held-out KWII,Held-out Gaussian log scores
+"Phenotype (0,0)",heldout_kwii,50,0.00322159194517457,0.0003404608419931205,0.0026372593119324,0.0039614387661843,Held-out KWII,Held-out binary logistic log scores

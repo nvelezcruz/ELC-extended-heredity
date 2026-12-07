@@ -1,0 +1,17 @@
+seed,factor,hereditary,method,predicted_hereditary
+540507659,Epigenetic,True,Marginal MI,True
+540507659,Epigenetic,True,Forward TE (original permutations),True
+540507659,Epigenetic,True,Forward TE (lineage permutations),True
+540507659,Epigenetic,True,Trait regression,True
+540507659,Epigenetic,True,Reciprocal TE (original permutations),True
+540507659,Epigenetic,True,Reciprocal TE (lineage permutations),True
+540507659,Epigenetic,True,Forward Gaussian regression,True
+540507659,Epigenetic,True,Reciprocal Gaussian regression,False
+540507659,Background,False,Marginal MI,True
+540507659,Background,False,Forward TE (original permutations),True
+540507659,Background,False,Forward TE (lineage permutations),True
+540507659,Background,False,Trait regression,True
+540507659,Background,False,Reciprocal TE (original permutations),False
+540507659,Background,False,Reciprocal TE (lineage permutations),False
+540507659,Background,False,Forward Gaussian regression,False
+540507659,Background,False,Reciprocal Gaussian regression,False

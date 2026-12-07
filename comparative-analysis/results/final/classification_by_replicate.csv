@@ -1,0 +1,1001 @@
+seed,factor,hereditary,method,predicted_hereditary
+1764644732,Epigenetic,True,Marginal MI,True
+1764644732,Epigenetic,True,Forward TE (original permutations),True
+1764644732,Epigenetic,True,Forward TE (lineage permutations),True
+1764644732,Epigenetic,True,Trait regression,True
+1764644732,Epigenetic,True,Reciprocal TE (original permutations),True
+1764644732,Epigenetic,True,Reciprocal TE (lineage permutations),True
+1764644732,Epigenetic,True,Forward Gaussian regression,True
+1764644732,Epigenetic,True,Reciprocal Gaussian regression,False
+1764644732,Epigenetic,True,Forward regularized Gaussian regression,True
+1764644732,Epigenetic,True,Reciprocal regularized Gaussian regression,True
+1764644732,Background,False,Marginal MI,True
+1764644732,Background,False,Forward TE (original permutations),True
+1764644732,Background,False,Forward TE (lineage permutations),True
+1764644732,Background,False,Trait regression,True
+1764644732,Background,False,Reciprocal TE (original permutations),False
+1764644732,Background,False,Reciprocal TE (lineage permutations),False
+1764644732,Background,False,Forward Gaussian regression,False
+1764644732,Background,False,Reciprocal Gaussian regression,False
+1764644732,Background,False,Forward regularized Gaussian regression,True
+1764644732,Background,False,Reciprocal regularized Gaussian regression,False
+931541893,Epigenetic,True,Marginal MI,True
+931541893,Epigenetic,True,Forward TE (original permutations),True
+931541893,Epigenetic,True,Forward TE (lineage permutations),True
+931541893,Epigenetic,True,Trait regression,True
+931541893,Epigenetic,True,Reciprocal TE (original permutations),True
+931541893,Epigenetic,True,Reciprocal TE (lineage permutations),True
+931541893,Epigenetic,True,Forward Gaussian regression,True
+931541893,Epigenetic,True,Reciprocal Gaussian regression,False
+931541893,Epigenetic,True,Forward regularized Gaussian regression,True
+931541893,Epigenetic,True,Reciprocal regularized Gaussian regression,True
+931541893,Background,False,Marginal MI,True
+931541893,Background,False,Forward TE (original permutations),True
+931541893,Background,False,Forward TE (lineage permutations),True
+931541893,Background,False,Trait regression,True
+931541893,Background,False,Reciprocal TE (original permutations),False
+931541893,Background,False,Reciprocal TE (lineage permutations),False
+931541893,Background,False,Forward Gaussian regression,False
+931541893,Background,False,Reciprocal Gaussian regression,False
+931541893,Background,False,Forward regularized Gaussian regression,True
+931541893,Background,False,Reciprocal regularized Gaussian regression,False
+1546849767,Epigenetic,True,Marginal MI,True
+1546849767,Epigenetic,True,Forward TE (original permutations),True
+1546849767,Epigenetic,True,Forward TE (lineage permutations),True
+1546849767,Epigenetic,True,Trait regression,True
+1546849767,Epigenetic,True,Reciprocal TE (original permutations),True
+1546849767,Epigenetic,True,Reciprocal TE (lineage permutations),True
+1546849767,Epigenetic,True,Forward Gaussian regression,True
+1546849767,Epigenetic,True,Reciprocal Gaussian regression,False
+1546849767,Epigenetic,True,Forward regularized Gaussian regression,True
+1546849767,Epigenetic,True,Reciprocal regularized Gaussian regression,True
+1546849767,Background,False,Marginal MI,True
+1546849767,Background,False,Forward TE (original permutations),True
+1546849767,Background,False,Forward TE (lineage permutations),True
+1546849767,Background,False,Trait regression,True
+1546849767,Background,False,Reciprocal TE (original permutations),False
+1546849767,Background,False,Reciprocal TE (lineage permutations),False
+1546849767,Background,False,Forward Gaussian regression,False
+1546849767,Background,False,Reciprocal Gaussian regression,False
+1546849767,Background,False,Forward regularized Gaussian regression,True
+1546849767,Background,False,Reciprocal regularized Gaussian regression,False
+3922665659,Epigenetic,True,Marginal MI,True
+3922665659,Epigenetic,True,Forward TE (original permutations),True
+3922665659,Epigenetic,True,Forward TE (lineage permutations),True
+3922665659,Epigenetic,True,Trait regression,True
+3922665659,Epigenetic,True,Reciprocal TE (original permutations),True
+3922665659,Epigenetic,True,Reciprocal TE (lineage permutations),True
+3922665659,Epigenetic,True,Forward Gaussian regression,True
+3922665659,Epigenetic,True,Reciprocal Gaussian regression,False
+3922665659,Epigenetic,True,Forward regularized Gaussian regression,True
+3922665659,Epigenetic,True,Reciprocal regularized Gaussian regression,True
+3922665659,Background,False,Marginal MI,True
+3922665659,Background,False,Forward TE (original permutations),True
+3922665659,Background,False,Forward TE (lineage permutations),True
+3922665659,Background,False,Trait regression,True
+3922665659,Background,False,Reciprocal TE (original permutations),False
+3922665659,Background,False,Reciprocal TE (lineage permutations),False
+3922665659,Background,False,Forward Gaussian regression,False
+3922665659,Background,False,Reciprocal Gaussian regression,False
+3922665659,Background,False,Forward regularized Gaussian regression,True
+3922665659,Background,False,Reciprocal regularized Gaussian regression,False
+4199470480,Epigenetic,True,Marginal MI,True
+4199470480,Epigenetic,True,Forward TE (original permutations),True
+4199470480,Epigenetic,True,Forward TE (lineage permutations),True
+4199470480,Epigenetic,True,Trait regression,True
+4199470480,Epigenetic,True,Reciprocal TE (original permutations),True
+4199470480,Epigenetic,True,Reciprocal TE (lineage permutations),True
+4199470480,Epigenetic,True,Forward Gaussian regression,True
+4199470480,Epigenetic,True,Reciprocal Gaussian regression,False
+4199470480,Epigenetic,True,Forward regularized Gaussian regression,True
+4199470480,Epigenetic,True,Reciprocal regularized Gaussian regression,True
+4199470480,Background,False,Marginal MI,True
+4199470480,Background,False,Forward TE (original permutations),True
+4199470480,Background,False,Forward TE (lineage permutations),True
+4199470480,Background,False,Trait regression,True
+4199470480,Background,False,Reciprocal TE (original permutations),False
+4199470480,Background,False,Reciprocal TE (lineage permutations),False
+4199470480,Background,False,Forward Gaussian regression,False
+4199470480,Background,False,Reciprocal Gaussian regression,False
+4199470480,Background,False,Forward regularized Gaussian regression,True
+4199470480,Background,False,Reciprocal regularized Gaussian regression,False
+3418553824,Epigenetic,True,Marginal MI,True
+3418553824,Epigenetic,True,Forward TE (original permutations),True
+3418553824,Epigenetic,True,Forward TE (lineage permutations),True
+3418553824,Epigenetic,True,Trait regression,True
+3418553824,Epigenetic,True,Reciprocal TE (original permutations),True
+3418553824,Epigenetic,True,Reciprocal TE (lineage permutations),True
+3418553824,Epigenetic,True,Forward Gaussian regression,True
+3418553824,Epigenetic,True,Reciprocal Gaussian regression,False
+3418553824,Epigenetic,True,Forward regularized Gaussian regression,True
+3418553824,Epigenetic,True,Reciprocal regularized Gaussian regression,True
+3418553824,Background,False,Marginal MI,True
+3418553824,Background,False,Forward TE (original permutations),True
+3418553824,Background,False,Forward TE (lineage permutations),True
+3418553824,Background,False,Trait regression,True
+3418553824,Background,False,Reciprocal TE (original permutations),False
+3418553824,Background,False,Reciprocal TE (lineage permutations),False
+3418553824,Background,False,Forward Gaussian regression,False
+3418553824,Background,False,Reciprocal Gaussian regression,False
+3418553824,Background,False,Forward regularized Gaussian regression,True
+3418553824,Background,False,Reciprocal regularized Gaussian regression,False
+1869706679,Epigenetic,True,Marginal MI,True
+1869706679,Epigenetic,True,Forward TE (original permutations),True
+1869706679,Epigenetic,True,Forward TE (lineage permutations),True
+1869706679,Epigenetic,True,Trait regression,True
+1869706679,Epigenetic,True,Reciprocal TE (original permutations),True
+1869706679,Epigenetic,True,Reciprocal TE (lineage permutations),True
+1869706679,Epigenetic,True,Forward Gaussian regression,True
+1869706679,Epigenetic,True,Reciprocal Gaussian regression,False
+1869706679,Epigenetic,True,Forward regularized Gaussian regression,True
+1869706679,Epigenetic,True,Reciprocal regularized Gaussian regression,True
+1869706679,Background,False,Marginal MI,True
+1869706679,Background,False,Forward TE (original permutations),True
+1869706679,Background,False,Forward TE (lineage permutations),True
+1869706679,Background,False,Trait regression,True
+1869706679,Background,False,Reciprocal TE (original permutations),False
+1869706679,Background,False,Reciprocal TE (lineage permutations),False
+1869706679,Background,False,Forward Gaussian regression,False
+1869706679,Background,False,Reciprocal Gaussian regression,False
+1869706679,Background,False,Forward regularized Gaussian regression,True
+1869706679,Background,False,Reciprocal regularized Gaussian regression,False
+2387760192,Epigenetic,True,Marginal MI,True
+2387760192,Epigenetic,True,Forward TE (original permutations),True
+2387760192,Epigenetic,True,Forward TE (lineage permutations),True
+2387760192,Epigenetic,True,Trait regression,True
+2387760192,Epigenetic,True,Reciprocal TE (original permutations),True
+2387760192,Epigenetic,True,Reciprocal TE (lineage permutations),True
+2387760192,Epigenetic,True,Forward Gaussian regression,True
+2387760192,Epigenetic,True,Reciprocal Gaussian regression,False
+2387760192,Epigenetic,True,Forward regularized Gaussian regression,True
+2387760192,Epigenetic,True,Reciprocal regularized Gaussian regression,True
+2387760192,Background,False,Marginal MI,True
+2387760192,Background,False,Forward TE (original permutations),True
+2387760192,Background,False,Forward TE (lineage permutations),True
+2387760192,Background,False,Trait regression,True
+2387760192,Background,False,Reciprocal TE (original permutations),False
+2387760192,Background,False,Reciprocal TE (lineage permutations),False
+2387760192,Background,False,Forward Gaussian regression,False
+2387760192,Background,False,Reciprocal Gaussian regression,False
+2387760192,Background,False,Forward regularized Gaussian regression,True
+2387760192,Background,False,Reciprocal regularized Gaussian regression,False
+2648958486,Epigenetic,True,Marginal MI,True
+2648958486,Epigenetic,True,Forward TE (original permutations),True
+2648958486,Epigenetic,True,Forward TE (lineage permutations),True
+2648958486,Epigenetic,True,Trait regression,True
+2648958486,Epigenetic,True,Reciprocal TE (original permutations),True
+2648958486,Epigenetic,True,Reciprocal TE (lineage permutations),True
+2648958486,Epigenetic,True,Forward Gaussian regression,True
+2648958486,Epigenetic,True,Reciprocal Gaussian regression,False
+2648958486,Epigenetic,True,Forward regularized Gaussian regression,True
+2648958486,Epigenetic,True,Reciprocal regularized Gaussian regression,True
+2648958486,Background,False,Marginal MI,True
+2648958486,Background,False,Forward TE (original permutations),True
+2648958486,Background,False,Forward TE (lineage permutations),True
+2648958486,Background,False,Trait regression,True
+2648958486,Background,False,Reciprocal TE (original permutations),False
+2648958486,Background,False,Reciprocal TE (lineage permutations),False
+2648958486,Background,False,Forward Gaussian regression,False
+2648958486,Background,False,Reciprocal Gaussian regression,False
+2648958486,Background,False,Forward regularized Gaussian regression,True
+2648958486,Background,False,Reciprocal regularized Gaussian regression,False
+1321465141,Epigenetic,True,Marginal MI,True
+1321465141,Epigenetic,True,Forward TE (original permutations),True
+1321465141,Epigenetic,True,Forward TE (lineage permutations),True
+1321465141,Epigenetic,True,Trait regression,True
+1321465141,Epigenetic,True,Reciprocal TE (original permutations),True
+1321465141,Epigenetic,True,Reciprocal TE (lineage permutations),True
+1321465141,Epigenetic,True,Forward Gaussian regression,True
+1321465141,Epigenetic,True,Reciprocal Gaussian regression,False
+1321465141,Epigenetic,True,Forward regularized Gaussian regression,True
+1321465141,Epigenetic,True,Reciprocal regularized Gaussian regression,True
+1321465141,Background,False,Marginal MI,True
+1321465141,Background,False,Forward TE (original permutations),True
+1321465141,Background,False,Forward TE (lineage permutations),True
+1321465141,Background,False,Trait regression,True
+1321465141,Background,False,Reciprocal TE (original permutations),False
+1321465141,Background,False,Reciprocal TE (lineage permutations),False
+1321465141,Background,False,Forward Gaussian regression,False
+1321465141,Background,False,Reciprocal Gaussian regression,False
+1321465141,Background,False,Forward regularized Gaussian regression,True
+1321465141,Background,False,Reciprocal regularized Gaussian regression,False
+2993279251,Epigenetic,True,Marginal MI,True
+2993279251,Epigenetic,True,Forward TE (original permutations),True
+2993279251,Epigenetic,True,Forward TE (lineage permutations),True
+2993279251,Epigenetic,True,Trait regression,True
+2993279251,Epigenetic,True,Reciprocal TE (original permutations),True
+2993279251,Epigenetic,True,Reciprocal TE (lineage permutations),True
+2993279251,Epigenetic,True,Forward Gaussian regression,True
+2993279251,Epigenetic,True,Reciprocal Gaussian regression,False
+2993279251,Epigenetic,True,Forward regularized Gaussian regression,True
+2993279251,Epigenetic,True,Reciprocal regularized Gaussian regression,True
+2993279251,Background,False,Marginal MI,True
+2993279251,Background,False,Forward TE (original permutations),True
+2993279251,Background,False,Forward TE (lineage permutations),True
+2993279251,Background,False,Trait regression,True
+2993279251,Background,False,Reciprocal TE (original permutations),False
+2993279251,Background,False,Reciprocal TE (lineage permutations),False
+2993279251,Background,False,Forward Gaussian regression,False
+2993279251,Background,False,Reciprocal Gaussian regression,False
+2993279251,Background,False,Forward regularized Gaussian regression,True
+2993279251,Background,False,Reciprocal regularized Gaussian regression,False
+4196087613,Epigenetic,True,Marginal MI,True
+4196087613,Epigenetic,True,Forward TE (original permutations),True
+4196087613,Epigenetic,True,Forward TE (lineage permutations),True
+4196087613,Epigenetic,True,Trait regression,True
+4196087613,Epigenetic,True,Reciprocal TE (original permutations),True
+4196087613,Epigenetic,True,Reciprocal TE (lineage permutations),True
+4196087613,Epigenetic,True,Forward Gaussian regression,True
+4196087613,Epigenetic,True,Reciprocal Gaussian regression,False
+4196087613,Epigenetic,True,Forward regularized Gaussian regression,True
+4196087613,Epigenetic,True,Reciprocal regularized Gaussian regression,True
+4196087613,Background,False,Marginal MI,True
+4196087613,Background,False,Forward TE (original permutations),True
+4196087613,Background,False,Forward TE (lineage permutations),True
+4196087613,Background,False,Trait regression,True
+4196087613,Background,False,Reciprocal TE (original permutations),False
+4196087613,Background,False,Reciprocal TE (lineage permutations),False
+4196087613,Background,False,Forward Gaussian regression,False
+4196087613,Background,False,Reciprocal Gaussian regression,False
+4196087613,Background,False,Forward regularized Gaussian regression,True
+4196087613,Background,False,Reciprocal regularized Gaussian regression,False
+1629557018,Epigenetic,True,Marginal MI,True
+1629557018,Epigenetic,True,Forward TE (original permutations),True
+1629557018,Epigenetic,True,Forward TE (lineage permutations),True
+1629557018,Epigenetic,True,Trait regression,True
+1629557018,Epigenetic,True,Reciprocal TE (original permutations),True
+1629557018,Epigenetic,True,Reciprocal TE (lineage permutations),True
+1629557018,Epigenetic,True,Forward Gaussian regression,True
+1629557018,Epigenetic,True,Reciprocal Gaussian regression,False
+1629557018,Epigenetic,True,Forward regularized Gaussian regression,True
+1629557018,Epigenetic,True,Reciprocal regularized Gaussian regression,True
+1629557018,Background,False,Marginal MI,True
+1629557018,Background,False,Forward TE (original permutations),True
+1629557018,Background,False,Forward TE (lineage permutations),True
+1629557018,Background,False,Trait regression,True
+1629557018,Background,False,Reciprocal TE (original permutations),False
+1629557018,Background,False,Reciprocal TE (lineage permutations),False
+1629557018,Background,False,Forward Gaussian regression,False
+1629557018,Background,False,Reciprocal Gaussian regression,False
+1629557018,Background,False,Forward regularized Gaussian regression,True
+1629557018,Background,False,Reciprocal regularized Gaussian regression,False
+2314004021,Epigenetic,True,Marginal MI,True
+2314004021,Epigenetic,True,Forward TE (original permutations),True
+2314004021,Epigenetic,True,Forward TE (lineage permutations),True
+2314004021,Epigenetic,True,Trait regression,True
+2314004021,Epigenetic,True,Reciprocal TE (original permutations),True
+2314004021,Epigenetic,True,Reciprocal TE (lineage permutations),True
+2314004021,Epigenetic,True,Forward Gaussian regression,True
+2314004021,Epigenetic,True,Reciprocal Gaussian regression,False
+2314004021,Epigenetic,True,Forward regularized Gaussian regression,True
+2314004021,Epigenetic,True,Reciprocal regularized Gaussian regression,True
+2314004021,Background,False,Marginal MI,True
+2314004021,Background,False,Forward TE (original permutations),True
+2314004021,Background,False,Forward TE (lineage permutations),True
+2314004021,Background,False,Trait regression,True
+2314004021,Background,False,Reciprocal TE (original permutations),False
+2314004021,Background,False,Reciprocal TE (lineage permutations),False
+2314004021,Background,False,Forward Gaussian regression,False
+2314004021,Background,False,Reciprocal Gaussian regression,False
+2314004021,Background,False,Forward regularized Gaussian regression,True
+2314004021,Background,False,Reciprocal regularized Gaussian regression,False
+3202873664,Epigenetic,True,Marginal MI,True
+3202873664,Epigenetic,True,Forward TE (original permutations),True
+3202873664,Epigenetic,True,Forward TE (lineage permutations),True
+3202873664,Epigenetic,True,Trait regression,True
+3202873664,Epigenetic,True,Reciprocal TE (original permutations),True
+3202873664,Epigenetic,True,Reciprocal TE (lineage permutations),True
+3202873664,Epigenetic,True,Forward Gaussian regression,True
+3202873664,Epigenetic,True,Reciprocal Gaussian regression,False
+3202873664,Epigenetic,True,Forward regularized Gaussian regression,True
+3202873664,Epigenetic,True,Reciprocal regularized Gaussian regression,True
+3202873664,Background,False,Marginal MI,True
+3202873664,Background,False,Forward TE (original permutations),True
+3202873664,Background,False,Forward TE (lineage permutations),True
+3202873664,Background,False,Trait regression,True
+3202873664,Background,False,Reciprocal TE (original permutations),False
+3202873664,Background,False,Reciprocal TE (lineage permutations),False
+3202873664,Background,False,Forward Gaussian regression,False
+3202873664,Background,False,Reciprocal Gaussian regression,False
+3202873664,Background,False,Forward regularized Gaussian regression,True
+3202873664,Background,False,Reciprocal regularized Gaussian regression,False
+2907365256,Epigenetic,True,Marginal MI,True
+2907365256,Epigenetic,True,Forward TE (original permutations),True
+2907365256,Epigenetic,True,Forward TE (lineage permutations),True
+2907365256,Epigenetic,True,Trait regression,True
+2907365256,Epigenetic,True,Reciprocal TE (original permutations),True
+2907365256,Epigenetic,True,Reciprocal TE (lineage permutations),True
+2907365256,Epigenetic,True,Forward Gaussian regression,True
+2907365256,Epigenetic,True,Reciprocal Gaussian regression,False
+2907365256,Epigenetic,True,Forward regularized Gaussian regression,True
+2907365256,Epigenetic,True,Reciprocal regularized Gaussian regression,True
+2907365256,Background,False,Marginal MI,True
+2907365256,Background,False,Forward TE (original permutations),True
+2907365256,Background,False,Forward TE (lineage permutations),True
+2907365256,Background,False,Trait regression,True
+2907365256,Background,False,Reciprocal TE (original permutations),False
+2907365256,Background,False,Reciprocal TE (lineage permutations),False
+2907365256,Background,False,Forward Gaussian regression,False
+2907365256,Background,False,Reciprocal Gaussian regression,False
+2907365256,Background,False,Forward regularized Gaussian regression,True
+2907365256,Background,False,Reciprocal regularized Gaussian regression,False
+80800960,Epigenetic,True,Marginal MI,True
+80800960,Epigenetic,True,Forward TE (original permutations),True
+80800960,Epigenetic,True,Forward TE (lineage permutations),True
+80800960,Epigenetic,True,Trait regression,True
+80800960,Epigenetic,True,Reciprocal TE (original permutations),True
+80800960,Epigenetic,True,Reciprocal TE (lineage permutations),True
+80800960,Epigenetic,True,Forward Gaussian regression,True
+80800960,Epigenetic,True,Reciprocal Gaussian regression,False
+80800960,Epigenetic,True,Forward regularized Gaussian regression,True
+80800960,Epigenetic,True,Reciprocal regularized Gaussian regression,True
+80800960,Background,False,Marginal MI,True
+80800960,Background,False,Forward TE (original permutations),True
+80800960,Background,False,Forward TE (lineage permutations),True
+80800960,Background,False,Trait regression,True
+80800960,Background,False,Reciprocal TE (original permutations),False
+80800960,Background,False,Reciprocal TE (lineage permutations),False
+80800960,Background,False,Forward Gaussian regression,False
+80800960,Background,False,Reciprocal Gaussian regression,False
+80800960,Background,False,Forward regularized Gaussian regression,True
+80800960,Background,False,Reciprocal regularized Gaussian regression,False
+1810376443,Epigenetic,True,Marginal MI,True
+1810376443,Epigenetic,True,Forward TE (original permutations),True
+1810376443,Epigenetic,True,Forward TE (lineage permutations),True
+1810376443,Epigenetic,True,Trait regression,True
+1810376443,Epigenetic,True,Reciprocal TE (original permutations),True
+1810376443,Epigenetic,True,Reciprocal TE (lineage permutations),True
+1810376443,Epigenetic,True,Forward Gaussian regression,True
+1810376443,Epigenetic,True,Reciprocal Gaussian regression,False
+1810376443,Epigenetic,True,Forward regularized Gaussian regression,True
+1810376443,Epigenetic,True,Reciprocal regularized Gaussian regression,True
+1810376443,Background,False,Marginal MI,True
+1810376443,Background,False,Forward TE (original permutations),True
+1810376443,Background,False,Forward TE (lineage permutations),True
+1810376443,Background,False,Trait regression,True
+1810376443,Background,False,Reciprocal TE (original permutations),False
+1810376443,Background,False,Reciprocal TE (lineage permutations),False
+1810376443,Background,False,Forward Gaussian regression,False
+1810376443,Background,False,Reciprocal Gaussian regression,False
+1810376443,Background,False,Forward regularized Gaussian regression,True
+1810376443,Background,False,Reciprocal regularized Gaussian regression,False
+3822573171,Epigenetic,True,Marginal MI,True
+3822573171,Epigenetic,True,Forward TE (original permutations),True
+3822573171,Epigenetic,True,Forward TE (lineage permutations),True
+3822573171,Epigenetic,True,Trait regression,True
+3822573171,Epigenetic,True,Reciprocal TE (original permutations),True
+3822573171,Epigenetic,True,Reciprocal TE (lineage permutations),True
+3822573171,Epigenetic,True,Forward Gaussian regression,True
+3822573171,Epigenetic,True,Reciprocal Gaussian regression,False
+3822573171,Epigenetic,True,Forward regularized Gaussian regression,True
+3822573171,Epigenetic,True,Reciprocal regularized Gaussian regression,True
+3822573171,Background,False,Marginal MI,True
+3822573171,Background,False,Forward TE (original permutations),True
+3822573171,Background,False,Forward TE (lineage permutations),True
+3822573171,Background,False,Trait regression,True
+3822573171,Background,False,Reciprocal TE (original permutations),False
+3822573171,Background,False,Reciprocal TE (lineage permutations),False
+3822573171,Background,False,Forward Gaussian regression,False
+3822573171,Background,False,Reciprocal Gaussian regression,False
+3822573171,Background,False,Forward regularized Gaussian regression,True
+3822573171,Background,False,Reciprocal regularized Gaussian regression,False
+3744429302,Epigenetic,True,Marginal MI,True
+3744429302,Epigenetic,True,Forward TE (original permutations),True
+3744429302,Epigenetic,True,Forward TE (lineage permutations),True
+3744429302,Epigenetic,True,Trait regression,True
+3744429302,Epigenetic,True,Reciprocal TE (original permutations),True
+3744429302,Epigenetic,True,Reciprocal TE (lineage permutations),True
+3744429302,Epigenetic,True,Forward Gaussian regression,True
+3744429302,Epigenetic,True,Reciprocal Gaussian regression,False
+3744429302,Epigenetic,True,Forward regularized Gaussian regression,True
+3744429302,Epigenetic,True,Reciprocal regularized Gaussian regression,True
+3744429302,Background,False,Marginal MI,True
+3744429302,Background,False,Forward TE (original permutations),True
+3744429302,Background,False,Forward TE (lineage permutations),True
+3744429302,Background,False,Trait regression,True
+3744429302,Background,False,Reciprocal TE (original permutations),False
+3744429302,Background,False,Reciprocal TE (lineage permutations),False
+3744429302,Background,False,Forward Gaussian regression,False
+3744429302,Background,False,Reciprocal Gaussian regression,False
+3744429302,Background,False,Forward regularized Gaussian regression,True
+3744429302,Background,False,Reciprocal regularized Gaussian regression,False
+3435495198,Epigenetic,True,Marginal MI,True
+3435495198,Epigenetic,True,Forward TE (original permutations),True
+3435495198,Epigenetic,True,Forward TE (lineage permutations),True
+3435495198,Epigenetic,True,Trait regression,True
+3435495198,Epigenetic,True,Reciprocal TE (original permutations),True
+3435495198,Epigenetic,True,Reciprocal TE (lineage permutations),True
+3435495198,Epigenetic,True,Forward Gaussian regression,True
+3435495198,Epigenetic,True,Reciprocal Gaussian regression,False
+3435495198,Epigenetic,True,Forward regularized Gaussian regression,True
+3435495198,Epigenetic,True,Reciprocal regularized Gaussian regression,True
+3435495198,Background,False,Marginal MI,True
+3435495198,Background,False,Forward TE (original permutations),True
+3435495198,Background,False,Forward TE (lineage permutations),True
+3435495198,Background,False,Trait regression,True
+3435495198,Background,False,Reciprocal TE (original permutations),False
+3435495198,Background,False,Reciprocal TE (lineage permutations),False
+3435495198,Background,False,Forward Gaussian regression,False
+3435495198,Background,False,Reciprocal Gaussian regression,False
+3435495198,Background,False,Forward regularized Gaussian regression,True
+3435495198,Background,False,Reciprocal regularized Gaussian regression,False
+314768764,Epigenetic,True,Marginal MI,True
+314768764,Epigenetic,True,Forward TE (original permutations),True
+314768764,Epigenetic,True,Forward TE (lineage permutations),True
+314768764,Epigenetic,True,Trait regression,True
+314768764,Epigenetic,True,Reciprocal TE (original permutations),True
+314768764,Epigenetic,True,Reciprocal TE (lineage permutations),True
+314768764,Epigenetic,True,Forward Gaussian regression,True
+314768764,Epigenetic,True,Reciprocal Gaussian regression,False
+314768764,Epigenetic,True,Forward regularized Gaussian regression,True
+314768764,Epigenetic,True,Reciprocal regularized Gaussian regression,True
+314768764,Background,False,Marginal MI,True
+314768764,Background,False,Forward TE (original permutations),True
+314768764,Background,False,Forward TE (lineage permutations),True
+314768764,Background,False,Trait regression,True
+314768764,Background,False,Reciprocal TE (original permutations),False
+314768764,Background,False,Reciprocal TE (lineage permutations),False
+314768764,Background,False,Forward Gaussian regression,False
+314768764,Background,False,Reciprocal Gaussian regression,False
+314768764,Background,False,Forward regularized Gaussian regression,True
+314768764,Background,False,Reciprocal regularized Gaussian regression,False
+1520046350,Epigenetic,True,Marginal MI,True
+1520046350,Epigenetic,True,Forward TE (original permutations),True
+1520046350,Epigenetic,True,Forward TE (lineage permutations),True
+1520046350,Epigenetic,True,Trait regression,True
+1520046350,Epigenetic,True,Reciprocal TE (original permutations),True
+1520046350,Epigenetic,True,Reciprocal TE (lineage permutations),True
+1520046350,Epigenetic,True,Forward Gaussian regression,True
+1520046350,Epigenetic,True,Reciprocal Gaussian regression,False
+1520046350,Epigenetic,True,Forward regularized Gaussian regression,True
+1520046350,Epigenetic,True,Reciprocal regularized Gaussian regression,True
+1520046350,Background,False,Marginal MI,True
+1520046350,Background,False,Forward TE (original permutations),True
+1520046350,Background,False,Forward TE (lineage permutations),True
+1520046350,Background,False,Trait regression,True
+1520046350,Background,False,Reciprocal TE (original permutations),False
+1520046350,Background,False,Reciprocal TE (lineage permutations),False
+1520046350,Background,False,Forward Gaussian regression,False
+1520046350,Background,False,Reciprocal Gaussian regression,False
+1520046350,Background,False,Forward regularized Gaussian regression,True
+1520046350,Background,False,Reciprocal regularized Gaussian regression,False
+450040508,Epigenetic,True,Marginal MI,True
+450040508,Epigenetic,True,Forward TE (original permutations),True
+450040508,Epigenetic,True,Forward TE (lineage permutations),True
+450040508,Epigenetic,True,Trait regression,True
+450040508,Epigenetic,True,Reciprocal TE (original permutations),True
+450040508,Epigenetic,True,Reciprocal TE (lineage permutations),True
+450040508,Epigenetic,True,Forward Gaussian regression,True
+450040508,Epigenetic,True,Reciprocal Gaussian regression,False
+450040508,Epigenetic,True,Forward regularized Gaussian regression,True
+450040508,Epigenetic,True,Reciprocal regularized Gaussian regression,True
+450040508,Background,False,Marginal MI,True
+450040508,Background,False,Forward TE (original permutations),True
+450040508,Background,False,Forward TE (lineage permutations),True
+450040508,Background,False,Trait regression,True
+450040508,Background,False,Reciprocal TE (original permutations),False
+450040508,Background,False,Reciprocal TE (lineage permutations),False
+450040508,Background,False,Forward Gaussian regression,False
+450040508,Background,False,Reciprocal Gaussian regression,False
+450040508,Background,False,Forward regularized Gaussian regression,True
+450040508,Background,False,Reciprocal regularized Gaussian regression,False
+2533343751,Epigenetic,True,Marginal MI,True
+2533343751,Epigenetic,True,Forward TE (original permutations),True
+2533343751,Epigenetic,True,Forward TE (lineage permutations),True
+2533343751,Epigenetic,True,Trait regression,True
+2533343751,Epigenetic,True,Reciprocal TE (original permutations),True
+2533343751,Epigenetic,True,Reciprocal TE (lineage permutations),True
+2533343751,Epigenetic,True,Forward Gaussian regression,True
+2533343751,Epigenetic,True,Reciprocal Gaussian regression,False
+2533343751,Epigenetic,True,Forward regularized Gaussian regression,True
+2533343751,Epigenetic,True,Reciprocal regularized Gaussian regression,True
+2533343751,Background,False,Marginal MI,True
+2533343751,Background,False,Forward TE (original permutations),True
+2533343751,Background,False,Forward TE (lineage permutations),True
+2533343751,Background,False,Trait regression,True
+2533343751,Background,False,Reciprocal TE (original permutations),False
+2533343751,Background,False,Reciprocal TE (lineage permutations),False
+2533343751,Background,False,Forward Gaussian regression,False
+2533343751,Background,False,Reciprocal Gaussian regression,False
+2533343751,Background,False,Forward regularized Gaussian regression,True
+2533343751,Background,False,Reciprocal regularized Gaussian regression,False
+2824910830,Epigenetic,True,Marginal MI,True
+2824910830,Epigenetic,True,Forward TE (original permutations),True
+2824910830,Epigenetic,True,Forward TE (lineage permutations),True
+2824910830,Epigenetic,True,Trait regression,True
+2824910830,Epigenetic,True,Reciprocal TE (original permutations),True
+2824910830,Epigenetic,True,Reciprocal TE (lineage permutations),True
+2824910830,Epigenetic,True,Forward Gaussian regression,True
+2824910830,Epigenetic,True,Reciprocal Gaussian regression,False
+2824910830,Epigenetic,True,Forward regularized Gaussian regression,True
+2824910830,Epigenetic,True,Reciprocal regularized Gaussian regression,True
+2824910830,Background,False,Marginal MI,True
+2824910830,Background,False,Forward TE (original permutations),True
+2824910830,Background,False,Forward TE (lineage permutations),True
+2824910830,Background,False,Trait regression,True
+2824910830,Background,False,Reciprocal TE (original permutations),False
+2824910830,Background,False,Reciprocal TE (lineage permutations),False
+2824910830,Background,False,Forward Gaussian regression,False
+2824910830,Background,False,Reciprocal Gaussian regression,False
+2824910830,Background,False,Forward regularized Gaussian regression,True
+2824910830,Background,False,Reciprocal regularized Gaussian regression,False
+1084277894,Epigenetic,True,Marginal MI,True
+1084277894,Epigenetic,True,Forward TE (original permutations),True
+1084277894,Epigenetic,True,Forward TE (lineage permutations),True
+1084277894,Epigenetic,True,Trait regression,True
+1084277894,Epigenetic,True,Reciprocal TE (original permutations),True
+1084277894,Epigenetic,True,Reciprocal TE (lineage permutations),True
+1084277894,Epigenetic,True,Forward Gaussian regression,True
+1084277894,Epigenetic,True,Reciprocal Gaussian regression,False
+1084277894,Epigenetic,True,Forward regularized Gaussian regression,True
+1084277894,Epigenetic,True,Reciprocal regularized Gaussian regression,True
+1084277894,Background,False,Marginal MI,True
+1084277894,Background,False,Forward TE (original permutations),True
+1084277894,Background,False,Forward TE (lineage permutations),True
+1084277894,Background,False,Trait regression,True
+1084277894,Background,False,Reciprocal TE (original permutations),True
+1084277894,Background,False,Reciprocal TE (lineage permutations),True
+1084277894,Background,False,Forward Gaussian regression,False
+1084277894,Background,False,Reciprocal Gaussian regression,False
+1084277894,Background,False,Forward regularized Gaussian regression,True
+1084277894,Background,False,Reciprocal regularized Gaussian regression,False
+1303931549,Epigenetic,True,Marginal MI,True
+1303931549,Epigenetic,True,Forward TE (original permutations),True
+1303931549,Epigenetic,True,Forward TE (lineage permutations),True
+1303931549,Epigenetic,True,Trait regression,True
+1303931549,Epigenetic,True,Reciprocal TE (original permutations),True
+1303931549,Epigenetic,True,Reciprocal TE (lineage permutations),True
+1303931549,Epigenetic,True,Forward Gaussian regression,True
+1303931549,Epigenetic,True,Reciprocal Gaussian regression,False
+1303931549,Epigenetic,True,Forward regularized Gaussian regression,True
+1303931549,Epigenetic,True,Reciprocal regularized Gaussian regression,True
+1303931549,Background,False,Marginal MI,True
+1303931549,Background,False,Forward TE (original permutations),True
+1303931549,Background,False,Forward TE (lineage permutations),True
+1303931549,Background,False,Trait regression,True
+1303931549,Background,False,Reciprocal TE (original permutations),False
+1303931549,Background,False,Reciprocal TE (lineage permutations),False
+1303931549,Background,False,Forward Gaussian regression,False
+1303931549,Background,False,Reciprocal Gaussian regression,False
+1303931549,Background,False,Forward regularized Gaussian regression,True
+1303931549,Background,False,Reciprocal regularized Gaussian regression,False
+2194936376,Epigenetic,True,Marginal MI,True
+2194936376,Epigenetic,True,Forward TE (original permutations),True
+2194936376,Epigenetic,True,Forward TE (lineage permutations),True
+2194936376,Epigenetic,True,Trait regression,True
+2194936376,Epigenetic,True,Reciprocal TE (original permutations),True
+2194936376,Epigenetic,True,Reciprocal TE (lineage permutations),True
+2194936376,Epigenetic,True,Forward Gaussian regression,True
+2194936376,Epigenetic,True,Reciprocal Gaussian regression,False
+2194936376,Epigenetic,True,Forward regularized Gaussian regression,True
+2194936376,Epigenetic,True,Reciprocal regularized Gaussian regression,True
+2194936376,Background,False,Marginal MI,True
+2194936376,Background,False,Forward TE (original permutations),True
+2194936376,Background,False,Forward TE (lineage permutations),True
+2194936376,Background,False,Trait regression,True
+2194936376,Background,False,Reciprocal TE (original permutations),False
+2194936376,Background,False,Reciprocal TE (lineage permutations),False
+2194936376,Background,False,Forward Gaussian regression,False
+2194936376,Background,False,Reciprocal Gaussian regression,False
+2194936376,Background,False,Forward regularized Gaussian regression,True
+2194936376,Background,False,Reciprocal regularized Gaussian regression,False
+1409070622,Epigenetic,True,Marginal MI,True
+1409070622,Epigenetic,True,Forward TE (original permutations),True
+1409070622,Epigenetic,True,Forward TE (lineage permutations),True
+1409070622,Epigenetic,True,Trait regression,True
+1409070622,Epigenetic,True,Reciprocal TE (original permutations),True
+1409070622,Epigenetic,True,Reciprocal TE (lineage permutations),True
+1409070622,Epigenetic,True,Forward Gaussian regression,True
+1409070622,Epigenetic,True,Reciprocal Gaussian regression,False
+1409070622,Epigenetic,True,Forward regularized Gaussian regression,True
+1409070622,Epigenetic,True,Reciprocal regularized Gaussian regression,True
+1409070622,Background,False,Marginal MI,True
+1409070622,Background,False,Forward TE (original permutations),True
+1409070622,Background,False,Forward TE (lineage permutations),True
+1409070622,Background,False,Trait regression,True
+1409070622,Background,False,Reciprocal TE (original permutations),False
+1409070622,Background,False,Reciprocal TE (lineage permutations),False
+1409070622,Background,False,Forward Gaussian regression,False
+1409070622,Background,False,Reciprocal Gaussian regression,False
+1409070622,Background,False,Forward regularized Gaussian regression,True
+1409070622,Background,False,Reciprocal regularized Gaussian regression,False
+3437220839,Epigenetic,True,Marginal MI,True
+3437220839,Epigenetic,True,Forward TE (original permutations),True
+3437220839,Epigenetic,True,Forward TE (lineage permutations),True
+3437220839,Epigenetic,True,Trait regression,True
+3437220839,Epigenetic,True,Reciprocal TE (original permutations),True
+3437220839,Epigenetic,True,Reciprocal TE (lineage permutations),True
+3437220839,Epigenetic,True,Forward Gaussian regression,True
+3437220839,Epigenetic,True,Reciprocal Gaussian regression,False
+3437220839,Epigenetic,True,Forward regularized Gaussian regression,True
+3437220839,Epigenetic,True,Reciprocal regularized Gaussian regression,True
+3437220839,Background,False,Marginal MI,True
+3437220839,Background,False,Forward TE (original permutations),True
+3437220839,Background,False,Forward TE (lineage permutations),True
+3437220839,Background,False,Trait regression,True
+3437220839,Background,False,Reciprocal TE (original permutations),False
+3437220839,Background,False,Reciprocal TE (lineage permutations),False
+3437220839,Background,False,Forward Gaussian regression,False
+3437220839,Background,False,Reciprocal Gaussian regression,False
+3437220839,Background,False,Forward regularized Gaussian regression,True
+3437220839,Background,False,Reciprocal regularized Gaussian regression,False
+2764567751,Epigenetic,True,Marginal MI,True
+2764567751,Epigenetic,True,Forward TE (original permutations),True
+2764567751,Epigenetic,True,Forward TE (lineage permutations),True
+2764567751,Epigenetic,True,Trait regression,True
+2764567751,Epigenetic,True,Reciprocal TE (original permutations),True
+2764567751,Epigenetic,True,Reciprocal TE (lineage permutations),True
+2764567751,Epigenetic,True,Forward Gaussian regression,True
+2764567751,Epigenetic,True,Reciprocal Gaussian regression,False
+2764567751,Epigenetic,True,Forward regularized Gaussian regression,True
+2764567751,Epigenetic,True,Reciprocal regularized Gaussian regression,True
+2764567751,Background,False,Marginal MI,True
+2764567751,Background,False,Forward TE (original permutations),True
+2764567751,Background,False,Forward TE (lineage permutations),True
+2764567751,Background,False,Trait regression,True
+2764567751,Background,False,Reciprocal TE (original permutations),False
+2764567751,Background,False,Reciprocal TE (lineage permutations),False
+2764567751,Background,False,Forward Gaussian regression,False
+2764567751,Background,False,Reciprocal Gaussian regression,False
+2764567751,Background,False,Forward regularized Gaussian regression,True
+2764567751,Background,False,Reciprocal regularized Gaussian regression,False
+1777104085,Epigenetic,True,Marginal MI,True
+1777104085,Epigenetic,True,Forward TE (original permutations),True
+1777104085,Epigenetic,True,Forward TE (lineage permutations),True
+1777104085,Epigenetic,True,Trait regression,True
+1777104085,Epigenetic,True,Reciprocal TE (original permutations),True
+1777104085,Epigenetic,True,Reciprocal TE (lineage permutations),True
+1777104085,Epigenetic,True,Forward Gaussian regression,True
+1777104085,Epigenetic,True,Reciprocal Gaussian regression,False
+1777104085,Epigenetic,True,Forward regularized Gaussian regression,True
+1777104085,Epigenetic,True,Reciprocal regularized Gaussian regression,True
+1777104085,Background,False,Marginal MI,True
+1777104085,Background,False,Forward TE (original permutations),True
+1777104085,Background,False,Forward TE (lineage permutations),True
+1777104085,Background,False,Trait regression,True
+1777104085,Background,False,Reciprocal TE (original permutations),False
+1777104085,Background,False,Reciprocal TE (lineage permutations),False
+1777104085,Background,False,Forward Gaussian regression,False
+1777104085,Background,False,Reciprocal Gaussian regression,False
+1777104085,Background,False,Forward regularized Gaussian regression,True
+1777104085,Background,False,Reciprocal regularized Gaussian regression,False
+3041095915,Epigenetic,True,Marginal MI,True
+3041095915,Epigenetic,True,Forward TE (original permutations),True
+3041095915,Epigenetic,True,Forward TE (lineage permutations),True
+3041095915,Epigenetic,True,Trait regression,True
+3041095915,Epigenetic,True,Reciprocal TE (original permutations),True
+3041095915,Epigenetic,True,Reciprocal TE (lineage permutations),True
+3041095915,Epigenetic,True,Forward Gaussian regression,True
+3041095915,Epigenetic,True,Reciprocal Gaussian regression,False
+3041095915,Epigenetic,True,Forward regularized Gaussian regression,True
+3041095915,Epigenetic,True,Reciprocal regularized Gaussian regression,True
+3041095915,Background,False,Marginal MI,True
+3041095915,Background,False,Forward TE (original permutations),True
+3041095915,Background,False,Forward TE (lineage permutations),True
+3041095915,Background,False,Trait regression,True
+3041095915,Background,False,Reciprocal TE (original permutations),False
+3041095915,Background,False,Reciprocal TE (lineage permutations),False
+3041095915,Background,False,Forward Gaussian regression,False
+3041095915,Background,False,Reciprocal Gaussian regression,False
+3041095915,Background,False,Forward regularized Gaussian regression,True
+3041095915,Background,False,Reciprocal regularized Gaussian regression,False
+4072152905,Epigenetic,True,Marginal MI,True
+4072152905,Epigenetic,True,Forward TE (original permutations),True
+4072152905,Epigenetic,True,Forward TE (lineage permutations),True
+4072152905,Epigenetic,True,Trait regression,True
+4072152905,Epigenetic,True,Reciprocal TE (original permutations),True
+4072152905,Epigenetic,True,Reciprocal TE (lineage permutations),True
+4072152905,Epigenetic,True,Forward Gaussian regression,True
+4072152905,Epigenetic,True,Reciprocal Gaussian regression,False
+4072152905,Epigenetic,True,Forward regularized Gaussian regression,True
+4072152905,Epigenetic,True,Reciprocal regularized Gaussian regression,True
+4072152905,Background,False,Marginal MI,True
+4072152905,Background,False,Forward TE (original permutations),True
+4072152905,Background,False,Forward TE (lineage permutations),True
+4072152905,Background,False,Trait regression,True
+4072152905,Background,False,Reciprocal TE (original permutations),False
+4072152905,Background,False,Reciprocal TE (lineage permutations),False
+4072152905,Background,False,Forward Gaussian regression,False
+4072152905,Background,False,Reciprocal Gaussian regression,False
+4072152905,Background,False,Forward regularized Gaussian regression,True
+4072152905,Background,False,Reciprocal regularized Gaussian regression,False
+1912314212,Epigenetic,True,Marginal MI,True
+1912314212,Epigenetic,True,Forward TE (original permutations),True
+1912314212,Epigenetic,True,Forward TE (lineage permutations),True
+1912314212,Epigenetic,True,Trait regression,True
+1912314212,Epigenetic,True,Reciprocal TE (original permutations),True
+1912314212,Epigenetic,True,Reciprocal TE (lineage permutations),True
+1912314212,Epigenetic,True,Forward Gaussian regression,True
+1912314212,Epigenetic,True,Reciprocal Gaussian regression,False
+1912314212,Epigenetic,True,Forward regularized Gaussian regression,True
+1912314212,Epigenetic,True,Reciprocal regularized Gaussian regression,True
+1912314212,Background,False,Marginal MI,True
+1912314212,Background,False,Forward TE (original permutations),True
+1912314212,Background,False,Forward TE (lineage permutations),True
+1912314212,Background,False,Trait regression,True
+1912314212,Background,False,Reciprocal TE (original permutations),False
+1912314212,Background,False,Reciprocal TE (lineage permutations),False
+1912314212,Background,False,Forward Gaussian regression,False
+1912314212,Background,False,Reciprocal Gaussian regression,False
+1912314212,Background,False,Forward regularized Gaussian regression,True
+1912314212,Background,False,Reciprocal regularized Gaussian regression,False
+1822835596,Epigenetic,True,Marginal MI,True
+1822835596,Epigenetic,True,Forward TE (original permutations),True
+1822835596,Epigenetic,True,Forward TE (lineage permutations),True
+1822835596,Epigenetic,True,Trait regression,True
+1822835596,Epigenetic,True,Reciprocal TE (original permutations),True
+1822835596,Epigenetic,True,Reciprocal TE (lineage permutations),True
+1822835596,Epigenetic,True,Forward Gaussian regression,True
+1822835596,Epigenetic,True,Reciprocal Gaussian regression,False
+1822835596,Epigenetic,True,Forward regularized Gaussian regression,True
+1822835596,Epigenetic,True,Reciprocal regularized Gaussian regression,True
+1822835596,Background,False,Marginal MI,True
+1822835596,Background,False,Forward TE (original permutations),True
+1822835596,Background,False,Forward TE (lineage permutations),True
+1822835596,Background,False,Trait regression,True
+1822835596,Background,False,Reciprocal TE (original permutations),False
+1822835596,Background,False,Reciprocal TE (lineage permutations),False
+1822835596,Background,False,Forward Gaussian regression,False
+1822835596,Background,False,Reciprocal Gaussian regression,False
+1822835596,Background,False,Forward regularized Gaussian regression,True
+1822835596,Background,False,Reciprocal regularized Gaussian regression,False
+2071072251,Epigenetic,True,Marginal MI,True
+2071072251,Epigenetic,True,Forward TE (original permutations),True
+2071072251,Epigenetic,True,Forward TE (lineage permutations),True
+2071072251,Epigenetic,True,Trait regression,True
+2071072251,Epigenetic,True,Reciprocal TE (original permutations),True
+2071072251,Epigenetic,True,Reciprocal TE (lineage permutations),True
+2071072251,Epigenetic,True,Forward Gaussian regression,True
+2071072251,Epigenetic,True,Reciprocal Gaussian regression,False
+2071072251,Epigenetic,True,Forward regularized Gaussian regression,True
+2071072251,Epigenetic,True,Reciprocal regularized Gaussian regression,True
+2071072251,Background,False,Marginal MI,True
+2071072251,Background,False,Forward TE (original permutations),True
+2071072251,Background,False,Forward TE (lineage permutations),True
+2071072251,Background,False,Trait regression,True
+2071072251,Background,False,Reciprocal TE (original permutations),False
+2071072251,Background,False,Reciprocal TE (lineage permutations),False
+2071072251,Background,False,Forward Gaussian regression,False
+2071072251,Background,False,Reciprocal Gaussian regression,False
+2071072251,Background,False,Forward regularized Gaussian regression,True
+2071072251,Background,False,Reciprocal regularized Gaussian regression,False
+3664632161,Epigenetic,True,Marginal MI,True
+3664632161,Epigenetic,True,Forward TE (original permutations),True
+3664632161,Epigenetic,True,Forward TE (lineage permutations),True
+3664632161,Epigenetic,True,Trait regression,True
+3664632161,Epigenetic,True,Reciprocal TE (original permutations),True
+3664632161,Epigenetic,True,Reciprocal TE (lineage permutations),True
+3664632161,Epigenetic,True,Forward Gaussian regression,True
+3664632161,Epigenetic,True,Reciprocal Gaussian regression,False
+3664632161,Epigenetic,True,Forward regularized Gaussian regression,True
+3664632161,Epigenetic,True,Reciprocal regularized Gaussian regression,True
+3664632161,Background,False,Marginal MI,True
+3664632161,Background,False,Forward TE (original permutations),True
+3664632161,Background,False,Forward TE (lineage permutations),True
+3664632161,Background,False,Trait regression,True
+3664632161,Background,False,Reciprocal TE (original permutations),False
+3664632161,Background,False,Reciprocal TE (lineage permutations),False
+3664632161,Background,False,Forward Gaussian regression,False
+3664632161,Background,False,Reciprocal Gaussian regression,False
+3664632161,Background,False,Forward regularized Gaussian regression,True
+3664632161,Background,False,Reciprocal regularized Gaussian regression,False
+2622610538,Epigenetic,True,Marginal MI,True
+2622610538,Epigenetic,True,Forward TE (original permutations),True
+2622610538,Epigenetic,True,Forward TE (lineage permutations),True
+2622610538,Epigenetic,True,Trait regression,True
+2622610538,Epigenetic,True,Reciprocal TE (original permutations),True
+2622610538,Epigenetic,True,Reciprocal TE (lineage permutations),True
+2622610538,Epigenetic,True,Forward Gaussian regression,True
+2622610538,Epigenetic,True,Reciprocal Gaussian regression,False
+2622610538,Epigenetic,True,Forward regularized Gaussian regression,True
+2622610538,Epigenetic,True,Reciprocal regularized Gaussian regression,True
+2622610538,Background,False,Marginal MI,True
+2622610538,Background,False,Forward TE (original permutations),True
+2622610538,Background,False,Forward TE (lineage permutations),True
+2622610538,Background,False,Trait regression,True
+2622610538,Background,False,Reciprocal TE (original permutations),False
+2622610538,Background,False,Reciprocal TE (lineage permutations),False
+2622610538,Background,False,Forward Gaussian regression,False
+2622610538,Background,False,Reciprocal Gaussian regression,False
+2622610538,Background,False,Forward regularized Gaussian regression,True
+2622610538,Background,False,Reciprocal regularized Gaussian regression,False
+4013852645,Epigenetic,True,Marginal MI,True
+4013852645,Epigenetic,True,Forward TE (original permutations),True
+4013852645,Epigenetic,True,Forward TE (lineage permutations),True
+4013852645,Epigenetic,True,Trait regression,True
+4013852645,Epigenetic,True,Reciprocal TE (original permutations),True
+4013852645,Epigenetic,True,Reciprocal TE (lineage permutations),True
+4013852645,Epigenetic,True,Forward Gaussian regression,True
+4013852645,Epigenetic,True,Reciprocal Gaussian regression,False
+4013852645,Epigenetic,True,Forward regularized Gaussian regression,True
+4013852645,Epigenetic,True,Reciprocal regularized Gaussian regression,True
+4013852645,Background,False,Marginal MI,True
+4013852645,Background,False,Forward TE (original permutations),True
+4013852645,Background,False,Forward TE (lineage permutations),True
+4013852645,Background,False,Trait regression,True
+4013852645,Background,False,Reciprocal TE (original permutations),True
+4013852645,Background,False,Reciprocal TE (lineage permutations),True
+4013852645,Background,False,Forward Gaussian regression,False
+4013852645,Background,False,Reciprocal Gaussian regression,False
+4013852645,Background,False,Forward regularized Gaussian regression,True
+4013852645,Background,False,Reciprocal regularized Gaussian regression,False
+782339275,Epigenetic,True,Marginal MI,True
+782339275,Epigenetic,True,Forward TE (original permutations),True
+782339275,Epigenetic,True,Forward TE (lineage permutations),True
+782339275,Epigenetic,True,Trait regression,True
+782339275,Epigenetic,True,Reciprocal TE (original permutations),True
+782339275,Epigenetic,True,Reciprocal TE (lineage permutations),True
+782339275,Epigenetic,True,Forward Gaussian regression,True
+782339275,Epigenetic,True,Reciprocal Gaussian regression,False
+782339275,Epigenetic,True,Forward regularized Gaussian regression,True
+782339275,Epigenetic,True,Reciprocal regularized Gaussian regression,True
+782339275,Background,False,Marginal MI,True
+782339275,Background,False,Forward TE (original permutations),True
+782339275,Background,False,Forward TE (lineage permutations),True
+782339275,Background,False,Trait regression,True
+782339275,Background,False,Reciprocal TE (original permutations),False
+782339275,Background,False,Reciprocal TE (lineage permutations),False
+782339275,Background,False,Forward Gaussian regression,False
+782339275,Background,False,Reciprocal Gaussian regression,False
+782339275,Background,False,Forward regularized Gaussian regression,True
+782339275,Background,False,Reciprocal regularized Gaussian regression,False
+2280292157,Epigenetic,True,Marginal MI,True
+2280292157,Epigenetic,True,Forward TE (original permutations),True
+2280292157,Epigenetic,True,Forward TE (lineage permutations),True
+2280292157,Epigenetic,True,Trait regression,True
+2280292157,Epigenetic,True,Reciprocal TE (original permutations),True
+2280292157,Epigenetic,True,Reciprocal TE (lineage permutations),True
+2280292157,Epigenetic,True,Forward Gaussian regression,True
+2280292157,Epigenetic,True,Reciprocal Gaussian regression,False
+2280292157,Epigenetic,True,Forward regularized Gaussian regression,True
+2280292157,Epigenetic,True,Reciprocal regularized Gaussian regression,True
+2280292157,Background,False,Marginal MI,True
+2280292157,Background,False,Forward TE (original permutations),True
+2280292157,Background,False,Forward TE (lineage permutations),True
+2280292157,Background,False,Trait regression,True
+2280292157,Background,False,Reciprocal TE (original permutations),False
+2280292157,Background,False,Reciprocal TE (lineage permutations),False
+2280292157,Background,False,Forward Gaussian regression,False
+2280292157,Background,False,Reciprocal Gaussian regression,False
+2280292157,Background,False,Forward regularized Gaussian regression,True
+2280292157,Background,False,Reciprocal regularized Gaussian regression,False
+569463617,Epigenetic,True,Marginal MI,True
+569463617,Epigenetic,True,Forward TE (original permutations),True
+569463617,Epigenetic,True,Forward TE (lineage permutations),True
+569463617,Epigenetic,True,Trait regression,True
+569463617,Epigenetic,True,Reciprocal TE (original permutations),True
+569463617,Epigenetic,True,Reciprocal TE (lineage permutations),True
+569463617,Epigenetic,True,Forward Gaussian regression,True
+569463617,Epigenetic,True,Reciprocal Gaussian regression,False
+569463617,Epigenetic,True,Forward regularized Gaussian regression,True
+569463617,Epigenetic,True,Reciprocal regularized Gaussian regression,True
+569463617,Background,False,Marginal MI,True
+569463617,Background,False,Forward TE (original permutations),True
+569463617,Background,False,Forward TE (lineage permutations),True
+569463617,Background,False,Trait regression,True
+569463617,Background,False,Reciprocal TE (original permutations),False
+569463617,Background,False,Reciprocal TE (lineage permutations),False
+569463617,Background,False,Forward Gaussian regression,False
+569463617,Background,False,Reciprocal Gaussian regression,False
+569463617,Background,False,Forward regularized Gaussian regression,True
+569463617,Background,False,Reciprocal regularized Gaussian regression,False
+4138890634,Epigenetic,True,Marginal MI,True
+4138890634,Epigenetic,True,Forward TE (original permutations),True
+4138890634,Epigenetic,True,Forward TE (lineage permutations),True
+4138890634,Epigenetic,True,Trait regression,True
+4138890634,Epigenetic,True,Reciprocal TE (original permutations),True
+4138890634,Epigenetic,True,Reciprocal TE (lineage permutations),True
+4138890634,Epigenetic,True,Forward Gaussian regression,True
+4138890634,Epigenetic,True,Reciprocal Gaussian regression,False
+4138890634,Epigenetic,True,Forward regularized Gaussian regression,True
+4138890634,Epigenetic,True,Reciprocal regularized Gaussian regression,True
+4138890634,Background,False,Marginal MI,True
+4138890634,Background,False,Forward TE (original permutations),True
+4138890634,Background,False,Forward TE (lineage permutations),True
+4138890634,Background,False,Trait regression,True
+4138890634,Background,False,Reciprocal TE (original permutations),False
+4138890634,Background,False,Reciprocal TE (lineage permutations),False
+4138890634,Background,False,Forward Gaussian regression,False
+4138890634,Background,False,Reciprocal Gaussian regression,False
+4138890634,Background,False,Forward regularized Gaussian regression,True
+4138890634,Background,False,Reciprocal regularized Gaussian regression,False
+2092068893,Epigenetic,True,Marginal MI,True
+2092068893,Epigenetic,True,Forward TE (original permutations),True
+2092068893,Epigenetic,True,Forward TE (lineage permutations),True
+2092068893,Epigenetic,True,Trait regression,True
+2092068893,Epigenetic,True,Reciprocal TE (original permutations),True
+2092068893,Epigenetic,True,Reciprocal TE (lineage permutations),True
+2092068893,Epigenetic,True,Forward Gaussian regression,True
+2092068893,Epigenetic,True,Reciprocal Gaussian regression,False
+2092068893,Epigenetic,True,Forward regularized Gaussian regression,True
+2092068893,Epigenetic,True,Reciprocal regularized Gaussian regression,True
+2092068893,Background,False,Marginal MI,True
+2092068893,Background,False,Forward TE (original permutations),True
+2092068893,Background,False,Forward TE (lineage permutations),True
+2092068893,Background,False,Trait regression,True
+2092068893,Background,False,Reciprocal TE (original permutations),False
+2092068893,Background,False,Reciprocal TE (lineage permutations),False
+2092068893,Background,False,Forward Gaussian regression,False
+2092068893,Background,False,Reciprocal Gaussian regression,False
+2092068893,Background,False,Forward regularized Gaussian regression,True
+2092068893,Background,False,Reciprocal regularized Gaussian regression,False
+1374356435,Epigenetic,True,Marginal MI,True
+1374356435,Epigenetic,True,Forward TE (original permutations),True
+1374356435,Epigenetic,True,Forward TE (lineage permutations),True
+1374356435,Epigenetic,True,Trait regression,True
+1374356435,Epigenetic,True,Reciprocal TE (original permutations),True
+1374356435,Epigenetic,True,Reciprocal TE (lineage permutations),True
+1374356435,Epigenetic,True,Forward Gaussian regression,True
+1374356435,Epigenetic,True,Reciprocal Gaussian regression,False
+1374356435,Epigenetic,True,Forward regularized Gaussian regression,True
+1374356435,Epigenetic,True,Reciprocal regularized Gaussian regression,True
+1374356435,Background,False,Marginal MI,True
+1374356435,Background,False,Forward TE (original permutations),True
+1374356435,Background,False,Forward TE (lineage permutations),True
+1374356435,Background,False,Trait regression,True
+1374356435,Background,False,Reciprocal TE (original permutations),False
+1374356435,Background,False,Reciprocal TE (lineage permutations),False
+1374356435,Background,False,Forward Gaussian regression,False
+1374356435,Background,False,Reciprocal Gaussian regression,False
+1374356435,Background,False,Forward regularized Gaussian regression,True
+1374356435,Background,False,Reciprocal regularized Gaussian regression,False
+3879597869,Epigenetic,True,Marginal MI,True
+3879597869,Epigenetic,True,Forward TE (original permutations),True
+3879597869,Epigenetic,True,Forward TE (lineage permutations),True
+3879597869,Epigenetic,True,Trait regression,True
+3879597869,Epigenetic,True,Reciprocal TE (original permutations),True
+3879597869,Epigenetic,True,Reciprocal TE (lineage permutations),True
+3879597869,Epigenetic,True,Forward Gaussian regression,True
+3879597869,Epigenetic,True,Reciprocal Gaussian regression,False
+3879597869,Epigenetic,True,Forward regularized Gaussian regression,True
+3879597869,Epigenetic,True,Reciprocal regularized Gaussian regression,True
+3879597869,Background,False,Marginal MI,True
+3879597869,Background,False,Forward TE (original permutations),True
+3879597869,Background,False,Forward TE (lineage permutations),True
+3879597869,Background,False,Trait regression,True
+3879597869,Background,False,Reciprocal TE (original permutations),False
+3879597869,Background,False,Reciprocal TE (lineage permutations),False
+3879597869,Background,False,Forward Gaussian regression,False
+3879597869,Background,False,Reciprocal Gaussian regression,False
+3879597869,Background,False,Forward regularized Gaussian regression,True
+3879597869,Background,False,Reciprocal regularized Gaussian regression,False
+100510894,Epigenetic,True,Marginal MI,True
+100510894,Epigenetic,True,Forward TE (original permutations),True
+100510894,Epigenetic,True,Forward TE (lineage permutations),True
+100510894,Epigenetic,True,Trait regression,True
+100510894,Epigenetic,True,Reciprocal TE (original permutations),True
+100510894,Epigenetic,True,Reciprocal TE (lineage permutations),True
+100510894,Epigenetic,True,Forward Gaussian regression,True
+100510894,Epigenetic,True,Reciprocal Gaussian regression,False
+100510894,Epigenetic,True,Forward regularized Gaussian regression,True
+100510894,Epigenetic,True,Reciprocal regularized Gaussian regression,True
+100510894,Background,False,Marginal MI,True
+100510894,Background,False,Forward TE (original permutations),True
+100510894,Background,False,Forward TE (lineage permutations),True
+100510894,Background,False,Trait regression,True
+100510894,Background,False,Reciprocal TE (original permutations),False
+100510894,Background,False,Reciprocal TE (lineage permutations),False
+100510894,Background,False,Forward Gaussian regression,False
+100510894,Background,False,Reciprocal Gaussian regression,False
+100510894,Background,False,Forward regularized Gaussian regression,True
+100510894,Background,False,Reciprocal regularized Gaussian regression,False
+894233062,Epigenetic,True,Marginal MI,True
+894233062,Epigenetic,True,Forward TE (original permutations),True
+894233062,Epigenetic,True,Forward TE (lineage permutations),True
+894233062,Epigenetic,True,Trait regression,True
+894233062,Epigenetic,True,Reciprocal TE (original permutations),True
+894233062,Epigenetic,True,Reciprocal TE (lineage permutations),True
+894233062,Epigenetic,True,Forward Gaussian regression,True
+894233062,Epigenetic,True,Reciprocal Gaussian regression,False
+894233062,Epigenetic,True,Forward regularized Gaussian regression,True
+894233062,Epigenetic,True,Reciprocal regularized Gaussian regression,True
+894233062,Background,False,Marginal MI,True
+894233062,Background,False,Forward TE (original permutations),True
+894233062,Background,False,Forward TE (lineage permutations),True
+894233062,Background,False,Trait regression,True
+894233062,Background,False,Reciprocal TE (original permutations),False
+894233062,Background,False,Reciprocal TE (lineage permutations),False
+894233062,Background,False,Forward Gaussian regression,True
+894233062,Background,False,Reciprocal Gaussian regression,False
+894233062,Background,False,Forward regularized Gaussian regression,True
+894233062,Background,False,Reciprocal regularized Gaussian regression,False

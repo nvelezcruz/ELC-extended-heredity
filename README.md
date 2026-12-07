@@ -4,6 +4,10 @@ Code and publication files for the simulated Extended Life Cycle (ELC) analysis 
 
 The repository contains the final C13 simulation, information analyses, intervention analyses, partial information decompositions, Fisher-information calculations, additional-lineage analysis, validation tests, and publication figures. Large simulated arrays and intermediate calibration runs are not versioned.
 
+## Comparative simulation analyses
+
+See [comparative-analysis](comparative-analysis/) for the revision code, results from 50 simulation replicates, figures, and reproduction commands.
+
 ## Publication record
 
 - `publication/manuscript/` contains the final manuscript source, figures, and PDF.

@@ -1,0 +1,11 @@
+method,n_replicates,epigenetic_correct,background_false_positives,sensitivity,false_positive_rate,specificity,balanced_accuracy,sensitivity_low,sensitivity_high,specificity_low,specificity_high
+Marginal MI,50,50,50,1.0,1.0,0.0,0.5,0.9288782635357954,1.0,0.0,0.07112173646420458
+Forward TE (original permutations),50,50,50,1.0,1.0,0.0,0.5,0.9288782635357954,1.0,0.0,0.07112173646420458
+Forward TE (lineage permutations),50,50,50,1.0,1.0,0.0,0.5,0.9288782635357954,1.0,0.0,0.07112173646420458
+Trait regression,50,50,50,1.0,1.0,0.0,0.5,0.9288782635357954,1.0,0.0,0.07112173646420458
+Reciprocal TE (original permutations),50,50,2,1.0,0.04,0.96,0.98,0.9288782635357954,1.0,0.8628623743960313,0.9951185665738638
+Reciprocal TE (lineage permutations),50,50,2,1.0,0.04,0.96,0.98,0.9288782635357954,1.0,0.8628623743960313,0.9951185665738638
+Forward Gaussian regression,50,50,1,1.0,0.02,0.98,0.99,0.9288782635357954,1.0,0.893530454288499,0.9994937720168847
+Reciprocal Gaussian regression,50,0,0,0.0,0.0,1.0,0.5,0.0,0.07112173646420458,0.9288782635357954,1.0
+Forward regularized Gaussian regression,50,50,50,1.0,1.0,0.0,0.5,0.9288782635357954,1.0,0.0,0.07112173646420458
+Reciprocal regularized Gaussian regression,50,50,0,1.0,0.0,1.0,1.0,0.9288782635357954,1.0,0.9288782635357954,1.0

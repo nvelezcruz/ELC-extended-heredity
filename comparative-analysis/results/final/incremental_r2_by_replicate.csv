@@ -1,0 +1,501 @@
+seed,trait,term,delta_r2
+80800960,Final growth,Epigenetic,0.01256716867578489
+80800960,Final maturation,Epigenetic,0.008881592546325368
+100510894,Final growth,Epigenetic,0.013862650630407258
+100510894,Final maturation,Epigenetic,0.010488854425669936
+314768764,Final growth,Epigenetic,0.013054999253786614
+314768764,Final maturation,Epigenetic,0.009539542763837172
+450040508,Final growth,Epigenetic,0.015102038591253697
+450040508,Final maturation,Epigenetic,0.008419048210761337
+569463617,Final growth,Epigenetic,0.013200991378238713
+569463617,Final maturation,Epigenetic,0.008051919169798971
+782339275,Final growth,Epigenetic,0.012592785394920258
+782339275,Final maturation,Epigenetic,0.007825229657682287
+894233062,Final growth,Epigenetic,0.012055051493872981
+894233062,Final maturation,Epigenetic,0.007697401118367253
+931541893,Final growth,Epigenetic,0.012498035252278772
+931541893,Final maturation,Epigenetic,0.008559874648777388
+1084277894,Final growth,Epigenetic,0.014862905467790455
+1084277894,Final maturation,Epigenetic,0.008898141558746908
+1303931549,Final growth,Epigenetic,0.013216471074649627
+1303931549,Final maturation,Epigenetic,0.007939827234320296
+1321465141,Final growth,Epigenetic,0.013423919926070282
+1321465141,Final maturation,Epigenetic,0.009519598566779752
+1374356435,Final growth,Epigenetic,0.012544597491962017
+1374356435,Final maturation,Epigenetic,0.008143024974114899
+1409070622,Final growth,Epigenetic,0.013455588559358023
+1409070622,Final maturation,Epigenetic,0.008244774029537827
+1520046350,Final growth,Epigenetic,0.014323925320417596
+1520046350,Final maturation,Epigenetic,0.008894829436538298
+1546849767,Final growth,Epigenetic,0.014023366403340898
+1546849767,Final maturation,Epigenetic,0.00845997641187557
+1629557018,Final growth,Epigenetic,0.013702762333269058
+1629557018,Final maturation,Epigenetic,0.009069804356384048
+1764644732,Final growth,Epigenetic,0.015137386588181423
+1764644732,Final maturation,Epigenetic,0.008255198927528129
+1777104085,Final growth,Epigenetic,0.01323740280153074
+1777104085,Final maturation,Epigenetic,0.008291153751997626
+1810376443,Final growth,Epigenetic,0.013611394022610912
+1810376443,Final maturation,Epigenetic,0.009121230377343359
+1822835596,Final growth,Epigenetic,0.013557623694191334
+1822835596,Final maturation,Epigenetic,0.008545267509014298
+1869706679,Final growth,Epigenetic,0.01310172109591945
+1869706679,Final maturation,Epigenetic,0.0083883341927381
+1912314212,Final growth,Epigenetic,0.012824922717674103
+1912314212,Final maturation,Epigenetic,0.00798544339544005
+2071072251,Final growth,Epigenetic,0.013331309671181457
+2071072251,Final maturation,Epigenetic,0.007073308133477285
+2092068893,Final growth,Epigenetic,0.013018261178485702
+2092068893,Final maturation,Epigenetic,0.00861827256776937
+2194936376,Final growth,Epigenetic,0.015520880250874947
+2194936376,Final maturation,Epigenetic,0.008640260988475035
+2280292157,Final growth,Epigenetic,0.012310041632752622
+2280292157,Final maturation,Epigenetic,0.006892041884491773
+2314004021,Final growth,Epigenetic,0.015063390706730573
+2314004021,Final maturation,Epigenetic,0.007690903827168416
+2387760192,Final growth,Epigenetic,0.013329821498852645
+2387760192,Final maturation,Epigenetic,0.008592664196008126
+2533343751,Final growth,Epigenetic,0.01509995328587077
+2533343751,Final maturation,Epigenetic,0.009369770522399956
+2622610538,Final growth,Epigenetic,0.013697628455099031
+2622610538,Final maturation,Epigenetic,0.010126273450220324
+2648958486,Final growth,Epigenetic,0.014706648221696095
+2648958486,Final maturation,Epigenetic,0.008959799152378989
+2764567751,Final growth,Epigenetic,0.014077704470565111
+2764567751,Final maturation,Epigenetic,0.007950728889942749
+2824910830,Final growth,Epigenetic,0.01342819470457357
+2824910830,Final maturation,Epigenetic,0.00815033880997662
+2907365256,Final growth,Epigenetic,0.013464016559950664
+2907365256,Final maturation,Epigenetic,0.009014901960679333
+2993279251,Final growth,Epigenetic,0.013695859386864795
+2993279251,Final maturation,Epigenetic,0.009010028153737193
+3041095915,Final growth,Epigenetic,0.013062516386442069
+3041095915,Final maturation,Epigenetic,0.008072497251278565
+3202873664,Final growth,Epigenetic,0.013496005731803096
+3202873664,Final maturation,Epigenetic,0.007780605999897716
+3418553824,Final growth,Epigenetic,0.014158863581731462
+3418553824,Final maturation,Epigenetic,0.007377398310533634
+3435495198,Final growth,Epigenetic,0.014135427337567119
+3435495198,Final maturation,Epigenetic,0.00928075272939144
+3437220839,Final growth,Epigenetic,0.012601562360429086
+3437220839,Final maturation,Epigenetic,0.007084781948286101
+3664632161,Final growth,Epigenetic,0.011363250020228088
+3664632161,Final maturation,Epigenetic,0.007022326881864327
+3744429302,Final growth,Epigenetic,0.013369566393067744
+3744429302,Final maturation,Epigenetic,0.009359603853854703
+3822573171,Final growth,Epigenetic,0.014697399481182982
+3822573171,Final maturation,Epigenetic,0.009100468739605572
+3879597869,Final growth,Epigenetic,0.013625504602036376
+3879597869,Final maturation,Epigenetic,0.007972271655528163
+3922665659,Final growth,Epigenetic,0.013828605456772336
+3922665659,Final maturation,Epigenetic,0.007660264641434433
+4013852645,Final growth,Epigenetic,0.01372641727517765
+4013852645,Final maturation,Epigenetic,0.008111801676202735
+4072152905,Final growth,Epigenetic,0.01351869110726378
+4072152905,Final maturation,Epigenetic,0.009003424226344148
+4138890634,Final growth,Epigenetic,0.014034423302218269
+4138890634,Final maturation,Epigenetic,0.008624582471604247
+4196087613,Final growth,Epigenetic,0.014007169757181415
+4196087613,Final maturation,Epigenetic,0.00876630197792505
+4199470480,Final growth,Epigenetic,0.012160363977649191
+4199470480,Final maturation,Epigenetic,0.007426752542276094
+80800960,Final growth,Ecological,0.030316649808674767
+80800960,Final maturation,Ecological,0.00215268516015632
+100510894,Final growth,Ecological,0.03032781894761516
+100510894,Final maturation,Ecological,0.002355626535556543
+314768764,Final growth,Ecological,0.03185961657156855
+314768764,Final maturation,Ecological,0.0033871301709819113
+450040508,Final growth,Ecological,0.035456236366544824
+450040508,Final maturation,Ecological,0.003335965230088167
+569463617,Final growth,Ecological,0.029870416822810775
+569463617,Final maturation,Ecological,0.0016713040799308798
+782339275,Final growth,Ecological,0.02841522337861091
+782339275,Final maturation,Ecological,0.001362392629730147
+894233062,Final growth,Ecological,0.031633837976461465
+894233062,Final maturation,Ecological,0.002517877352010922
+931541893,Final growth,Ecological,0.028476839914393315
+931541893,Final maturation,Ecological,0.0014789816293485636
+1084277894,Final growth,Ecological,0.03089635072678154
+1084277894,Final maturation,Ecological,0.0014789537538459907
+1303931549,Final growth,Ecological,0.027948774199574533
+1303931549,Final maturation,Ecological,0.0016818504034181725
+1321465141,Final growth,Ecological,0.029852567928773444
+1321465141,Final maturation,Ecological,0.00253480723498134
+1374356435,Final growth,Ecological,0.031051253284884672
+1374356435,Final maturation,Ecological,0.0027180244099254125
+1409070622,Final growth,Ecological,0.030956341909303742
+1409070622,Final maturation,Ecological,0.001608872039983722
+1520046350,Final growth,Ecological,0.03346568403640193
+1520046350,Final maturation,Ecological,0.003084659483558516
+1546849767,Final growth,Ecological,0.031077710671393977
+1546849767,Final maturation,Ecological,0.0023256945923944006
+1629557018,Final growth,Ecological,0.03258707160301744
+1629557018,Final maturation,Ecological,0.002484785090222874
+1764644732,Final growth,Ecological,0.03469177499927667
+1764644732,Final maturation,Ecological,0.0017669765936769721
+1777104085,Final growth,Ecological,0.029954110160876457
+1777104085,Final maturation,Ecological,0.0022385819356129932
+1810376443,Final growth,Ecological,0.029521093873516535
+1810376443,Final maturation,Ecological,0.00163390251569695
+1822835596,Final growth,Ecological,0.03085345233687431
+1822835596,Final maturation,Ecological,0.002060091908033801
+1869706679,Final growth,Ecological,0.0307983531489725
+1869706679,Final maturation,Ecological,0.0031228565650253115
+1912314212,Final growth,Ecological,0.030659409973467278
+1912314212,Final maturation,Ecological,0.0023231189422621146
+2071072251,Final growth,Ecological,0.029533225411616848
+2071072251,Final maturation,Ecological,0.0022165811096213073
+2092068893,Final growth,Ecological,0.027187573112616326
+2092068893,Final maturation,Ecological,0.0019767912104281526
+2194936376,Final growth,Ecological,0.029529647228801914
+2194936376,Final maturation,Ecological,0.0014185991901702888
+2280292157,Final growth,Ecological,0.030407515812531316
+2280292157,Final maturation,Ecological,0.0023464354203956983
+2314004021,Final growth,Ecological,0.03697962622648454
+2314004021,Final maturation,Ecological,0.0029670240896407796
+2387760192,Final growth,Ecological,0.02887593185344517
+2387760192,Final maturation,Ecological,0.0021427864282355102
+2533343751,Final growth,Ecological,0.031099226362546917
+2533343751,Final maturation,Ecological,0.002224835128233682
+2622610538,Final growth,Ecological,0.032650764705323354
+2622610538,Final maturation,Ecological,0.0027518136921809155
+2648958486,Final growth,Ecological,0.028744429902360702
+2648958486,Final maturation,Ecological,0.002299257316682346
+2764567751,Final growth,Ecological,0.02965880259871212
+2764567751,Final maturation,Ecological,0.00277787819869868
+2824910830,Final growth,Ecological,0.030385836170164326
+2824910830,Final maturation,Ecological,0.0020519983664026853
+2907365256,Final growth,Ecological,0.030767238021901733
+2907365256,Final maturation,Ecological,0.0024958267143709856
+2993279251,Final growth,Ecological,0.027940175985476712
+2993279251,Final maturation,Ecological,0.002585489478455494
+3041095915,Final growth,Ecological,0.03074617655045242
+3041095915,Final maturation,Ecological,0.002333445525866451
+3202873664,Final growth,Ecological,0.028643258978827357
+3202873664,Final maturation,Ecological,0.0016535354066403718
+3418553824,Final growth,Ecological,0.02981509049548159
+3418553824,Final maturation,Ecological,0.002374387269703737
+3435495198,Final growth,Ecological,0.032370393425796395
+3435495198,Final maturation,Ecological,0.003470337984704308
+3437220839,Final growth,Ecological,0.030098461966231893
+3437220839,Final maturation,Ecological,0.0022570895506924815
+3664632161,Final growth,Ecological,0.027919076766412698
+3664632161,Final maturation,Ecological,0.0015051395175608162
+3744429302,Final growth,Ecological,0.03356035534293622
+3744429302,Final maturation,Ecological,0.0029637678290984626
+3822573171,Final growth,Ecological,0.031055190273473587
+3822573171,Final maturation,Ecological,0.0015986869031257012
+3879597869,Final growth,Ecological,0.03183064381254419
+3879597869,Final maturation,Ecological,0.0022290684373834635
+3922665659,Final growth,Ecological,0.03288574877508521
+3922665659,Final maturation,Ecological,0.0028768683766569048
+4013852645,Final growth,Ecological,0.031306974806504684
+4013852645,Final maturation,Ecological,0.0030133016491509235
+4072152905,Final growth,Ecological,0.03226389638909288
+4072152905,Final maturation,Ecological,0.0036107508793270515
+4138890634,Final growth,Ecological,0.03099655200246676
+4138890634,Final maturation,Ecological,0.0022837751648291382
+4196087613,Final growth,Ecological,0.03150000592053637
+4196087613,Final maturation,Ecological,0.0018695396885036741
+4199470480,Final growth,Ecological,0.031010297096501604
+4199470480,Final maturation,Ecological,0.0025287276207985876
+80800960,Final growth,Abiotic background,0.005881268614277069
+80800960,Final maturation,Abiotic background,0.0009303294924503103
+100510894,Final growth,Abiotic background,0.006318018305759843
+100510894,Final maturation,Abiotic background,0.00040301711443324617
+314768764,Final growth,Abiotic background,0.0053303106641447995
+314768764,Final maturation,Abiotic background,0.0005376620345318717
+450040508,Final growth,Abiotic background,0.007694830681713394
+450040508,Final maturation,Abiotic background,0.0007334565131928983
+569463617,Final growth,Abiotic background,0.006737241010863704
+569463617,Final maturation,Abiotic background,0.0005115751435668114
+782339275,Final growth,Abiotic background,0.005707734872536729
+782339275,Final maturation,Abiotic background,0.0010442392991366622
+894233062,Final growth,Abiotic background,0.0077264842292860125
+894233062,Final maturation,Abiotic background,0.0013435126924564722
+931541893,Final growth,Abiotic background,0.006930659802681038
+931541893,Final maturation,Abiotic background,0.0011320574939071015
+1084277894,Final growth,Abiotic background,0.007410278851425867
+1084277894,Final maturation,Abiotic background,0.0010353543193177828
+1303931549,Final growth,Abiotic background,0.007713747262775517
+1303931549,Final maturation,Abiotic background,0.0011170147370344052
+1321465141,Final growth,Abiotic background,0.007205134456962581
+1321465141,Final maturation,Abiotic background,0.0012965110852737327
+1374356435,Final growth,Abiotic background,0.0074369900908681785
+1374356435,Final maturation,Abiotic background,0.0009994867235805227
+1409070622,Final growth,Abiotic background,0.0047550550009158865
+1409070622,Final maturation,Abiotic background,0.0015030975896245247
+1520046350,Final growth,Abiotic background,0.005758724754139188
+1520046350,Final maturation,Abiotic background,0.00032763170614757975
+1546849767,Final growth,Abiotic background,0.006593801603746785
+1546849767,Final maturation,Abiotic background,0.0009818561218432054
+1629557018,Final growth,Abiotic background,0.005543363796627787
+1629557018,Final maturation,Abiotic background,0.0012002148593709405
+1764644732,Final growth,Abiotic background,0.007035694721227226
+1764644732,Final maturation,Abiotic background,0.0009466917298499578
+1777104085,Final growth,Abiotic background,0.005526230686507372
+1777104085,Final maturation,Abiotic background,0.001363045692988063
+1810376443,Final growth,Abiotic background,0.006523681345829591
+1810376443,Final maturation,Abiotic background,0.0013603492231366587
+1822835596,Final growth,Abiotic background,0.006139204660037922
+1822835596,Final maturation,Abiotic background,0.000744250158063231
+1869706679,Final growth,Abiotic background,0.006760898516510405
+1869706679,Final maturation,Abiotic background,0.0010079821984964044
+1912314212,Final growth,Abiotic background,0.006190950314815757
+1912314212,Final maturation,Abiotic background,0.0012834167492306037
+2071072251,Final growth,Abiotic background,0.006088539216190014
+2071072251,Final maturation,Abiotic background,0.001147682770251568
+2092068893,Final growth,Abiotic background,0.00517967143092779
+2092068893,Final maturation,Abiotic background,0.001364853863025095
+2194936376,Final growth,Abiotic background,0.006394673898899361
+2194936376,Final maturation,Abiotic background,0.0011163662948087127
+2280292157,Final growth,Abiotic background,0.006258757448890262
+2280292157,Final maturation,Abiotic background,0.0009246216742255786
+2314004021,Final growth,Abiotic background,0.006796031253083701
+2314004021,Final maturation,Abiotic background,0.0008653256292716627
+2387760192,Final growth,Abiotic background,0.006148135789360909
+2387760192,Final maturation,Abiotic background,0.0005563382846076603
+2533343751,Final growth,Abiotic background,0.005365464583614421
+2533343751,Final maturation,Abiotic background,0.0016437183478071882
+2622610538,Final growth,Abiotic background,0.007085722166029651
+2622610538,Final maturation,Abiotic background,0.0016198150088539975
+2648958486,Final growth,Abiotic background,0.005776738058491548
+2648958486,Final maturation,Abiotic background,0.001276494134539119
+2764567751,Final growth,Abiotic background,0.005572060408486568
+2764567751,Final maturation,Abiotic background,0.0008607337926772596
+2824910830,Final growth,Abiotic background,0.005684092676700336
+2824910830,Final maturation,Abiotic background,0.0011602333354492345
+2907365256,Final growth,Abiotic background,0.0069308546000498295
+2907365256,Final maturation,Abiotic background,0.0011411722661540669
+2993279251,Final growth,Abiotic background,0.00618162733627825
+2993279251,Final maturation,Abiotic background,0.0012513044837507703
+3041095915,Final growth,Abiotic background,0.006716244386893444
+3041095915,Final maturation,Abiotic background,0.0014034613991079636
+3202873664,Final growth,Abiotic background,0.007741362033965582
+3202873664,Final maturation,Abiotic background,0.0008634817610484458
+3418553824,Final growth,Abiotic background,0.006022831429751907
+3418553824,Final maturation,Abiotic background,0.0004407925256681988
+3435495198,Final growth,Abiotic background,0.006647812397540642
+3435495198,Final maturation,Abiotic background,0.0005276374087306301
+3437220839,Final growth,Abiotic background,0.005348797611762102
+3437220839,Final maturation,Abiotic background,0.0007819707720373437
+3664632161,Final growth,Abiotic background,0.006920952273560044
+3664632161,Final maturation,Abiotic background,0.0010351236182242207
+3744429302,Final growth,Abiotic background,0.007566078830320455
+3744429302,Final maturation,Abiotic background,0.00011959022945440267
+3822573171,Final growth,Abiotic background,0.0068744748210448625
+3822573171,Final maturation,Abiotic background,0.00045217837133493255
+3879597869,Final growth,Abiotic background,0.006377844626437312
+3879597869,Final maturation,Abiotic background,0.0007942074924633946
+3922665659,Final growth,Abiotic background,0.005839194985017504
+3922665659,Final maturation,Abiotic background,0.0008636847088535626
+4013852645,Final growth,Abiotic background,0.005378454846073577
+4013852645,Final maturation,Abiotic background,4.902485966240544e-05
+4072152905,Final growth,Abiotic background,0.005807253162325887
+4072152905,Final maturation,Abiotic background,0.0008227738384743999
+4138890634,Final growth,Abiotic background,0.005833712934457669
+4138890634,Final maturation,Abiotic background,0.0015629638343928054
+4196087613,Final growth,Abiotic background,0.006755720404334475
+4196087613,Final maturation,Abiotic background,0.0008643644247271487
+4199470480,Final growth,Abiotic background,0.005983160878353377
+4199470480,Final maturation,Abiotic background,0.0007716374829480621
+80800960,Final growth,Epigenetic by ecological interaction,-0.00014235444632737515
+80800960,Final maturation,Epigenetic by ecological interaction,-6.25046689750608e-05
+100510894,Final growth,Epigenetic by ecological interaction,0.00012764187949776407
+100510894,Final maturation,Epigenetic by ecological interaction,0.00027658989215073593
+314768764,Final growth,Epigenetic by ecological interaction,6.069272084197053e-05
+314768764,Final maturation,Epigenetic by ecological interaction,-4.2022960597076775e-05
+450040508,Final growth,Epigenetic by ecological interaction,3.250875751770188e-05
+450040508,Final maturation,Epigenetic by ecological interaction,0.00012369925214561484
+569463617,Final growth,Epigenetic by ecological interaction,2.736116612578332e-05
+569463617,Final maturation,Epigenetic by ecological interaction,-7.192334786743082e-06
+782339275,Final growth,Epigenetic by ecological interaction,-5.263553750411987e-05
+782339275,Final maturation,Epigenetic by ecological interaction,3.9861982069178126e-05
+894233062,Final growth,Epigenetic by ecological interaction,6.126236363745985e-05
+894233062,Final maturation,Epigenetic by ecological interaction,0.00011475522019421813
+931541893,Final growth,Epigenetic by ecological interaction,0.00017460052615936306
+931541893,Final maturation,Epigenetic by ecological interaction,0.00012666304688035979
+1084277894,Final growth,Epigenetic by ecological interaction,1.6028188599692683e-05
+1084277894,Final maturation,Epigenetic by ecological interaction,-0.00010848162494547786
+1303931549,Final growth,Epigenetic by ecological interaction,-8.443908746513795e-05
+1303931549,Final maturation,Epigenetic by ecological interaction,-0.00020076014734515812
+1321465141,Final growth,Epigenetic by ecological interaction,-0.000150532498960243
+1321465141,Final maturation,Epigenetic by ecological interaction,-0.00025799610286436625
+1374356435,Final growth,Epigenetic by ecological interaction,0.0002573819141947764
+1374356435,Final maturation,Epigenetic by ecological interaction,0.0003790230627802593
+1409070622,Final growth,Epigenetic by ecological interaction,-0.00012599596220896903
+1409070622,Final maturation,Epigenetic by ecological interaction,2.872094896344546e-05
+1520046350,Final growth,Epigenetic by ecological interaction,0.00026602859727142825
+1520046350,Final maturation,Epigenetic by ecological interaction,8.798796843945134e-05
+1546849767,Final growth,Epigenetic by ecological interaction,-0.0001649526873374052
+1546849767,Final maturation,Epigenetic by ecological interaction,-5.401561148976608e-05
+1629557018,Final growth,Epigenetic by ecological interaction,-0.00013052739847752015
+1629557018,Final maturation,Epigenetic by ecological interaction,-0.00014020254499691465
+1764644732,Final growth,Epigenetic by ecological interaction,0.00033672117541405644
+1764644732,Final maturation,Epigenetic by ecological interaction,0.000553299871702384
+1777104085,Final growth,Epigenetic by ecological interaction,0.0001069118350821574
+1777104085,Final maturation,Epigenetic by ecological interaction,0.0002771324176975565
+1810376443,Final growth,Epigenetic by ecological interaction,0.00014151848604171402
+1810376443,Final maturation,Epigenetic by ecological interaction,5.259277419700226e-05
+1822835596,Final growth,Epigenetic by ecological interaction,9.070318093518104e-05
+1822835596,Final maturation,Epigenetic by ecological interaction,-0.00015388032881769043
+1869706679,Final growth,Epigenetic by ecological interaction,2.7530787689578062e-06
+1869706679,Final maturation,Epigenetic by ecological interaction,-0.00012461176968747711
+1912314212,Final growth,Epigenetic by ecological interaction,-1.8935052315760537e-05
+1912314212,Final maturation,Epigenetic by ecological interaction,1.47625233073434e-05
+2071072251,Final growth,Epigenetic by ecological interaction,0.00023687507571945599
+2071072251,Final maturation,Epigenetic by ecological interaction,0.000201225895131385
+2092068893,Final growth,Epigenetic by ecological interaction,1.8164027282385753e-05
+2092068893,Final maturation,Epigenetic by ecological interaction,-4.906456489250921e-05
+2194936376,Final growth,Epigenetic by ecological interaction,0.00013419866749664333
+2194936376,Final maturation,Epigenetic by ecological interaction,4.621238145441353e-05
+2280292157,Final growth,Epigenetic by ecological interaction,-5.4006611265200455e-05
+2280292157,Final maturation,Epigenetic by ecological interaction,-0.00015740078670833935
+2314004021,Final growth,Epigenetic by ecological interaction,-3.6710935411576884e-05
+2314004021,Final maturation,Epigenetic by ecological interaction,9.689335733220616e-05
+2387760192,Final growth,Epigenetic by ecological interaction,8.344574151775142e-05
+2387760192,Final maturation,Epigenetic by ecological interaction,0.00019133340138011157
+2533343751,Final growth,Epigenetic by ecological interaction,-6.206045909495916e-05
+2533343751,Final maturation,Epigenetic by ecological interaction,5.553067705887926e-05
+2622610538,Final growth,Epigenetic by ecological interaction,-3.5153787155017824e-05
+2622610538,Final maturation,Epigenetic by ecological interaction,7.472199548996805e-05
+2648958486,Final growth,Epigenetic by ecological interaction,3.904115200703551e-05
+2648958486,Final maturation,Epigenetic by ecological interaction,-4.308295624444458e-05
+2764567751,Final growth,Epigenetic by ecological interaction,-6.075208296907331e-05
+2764567751,Final maturation,Epigenetic by ecological interaction,0.00019608549640226514
+2824910830,Final growth,Epigenetic by ecological interaction,0.0001896666383608414
+2824910830,Final maturation,Epigenetic by ecological interaction,0.0002717821542916887
+2907365256,Final growth,Epigenetic by ecological interaction,1.1940246257502451e-05
+2907365256,Final maturation,Epigenetic by ecological interaction,0.00023697447093162793
+2993279251,Final growth,Epigenetic by ecological interaction,0.0004254104753369514
+2993279251,Final maturation,Epigenetic by ecological interaction,0.00020669774844728206
+3041095915,Final growth,Epigenetic by ecological interaction,-1.0727349237460437e-05
+3041095915,Final maturation,Epigenetic by ecological interaction,0.0001862086565814769
+3202873664,Final growth,Epigenetic by ecological interaction,0.00016197441842213944
+3202873664,Final maturation,Epigenetic by ecological interaction,0.0001438384595455755
+3418553824,Final growth,Epigenetic by ecological interaction,-0.0002510422343033891
+3418553824,Final maturation,Epigenetic by ecological interaction,-9.436638932036612e-05
+3435495198,Final growth,Epigenetic by ecological interaction,7.355237303352524e-05
+3435495198,Final maturation,Epigenetic by ecological interaction,6.35020160120181e-05
+3437220839,Final growth,Epigenetic by ecological interaction,5.0128715037955907e-05
+3437220839,Final maturation,Epigenetic by ecological interaction,0.00011588313654919968
+3664632161,Final growth,Epigenetic by ecological interaction,-8.541600256561921e-05
+3664632161,Final maturation,Epigenetic by ecological interaction,4.3861042979154163e-05
+3744429302,Final growth,Epigenetic by ecological interaction,0.0001837921687863897
+3744429302,Final maturation,Epigenetic by ecological interaction,-9.982072737613201e-05
+3822573171,Final growth,Epigenetic by ecological interaction,0.00016739436767809757
+3822573171,Final maturation,Epigenetic by ecological interaction,-0.00025389982917034537
+3879597869,Final growth,Epigenetic by ecological interaction,9.965184618565548e-05
+3879597869,Final maturation,Epigenetic by ecological interaction,7.096334956768757e-05
+3922665659,Final growth,Epigenetic by ecological interaction,-6.040863454737089e-05
+3922665659,Final maturation,Epigenetic by ecological interaction,-7.968497193089341e-06
+4013852645,Final growth,Epigenetic by ecological interaction,6.201617352186162e-05
+4013852645,Final maturation,Epigenetic by ecological interaction,-0.00017664546686901872
+4072152905,Final growth,Epigenetic by ecological interaction,9.918598533176226e-05
+4072152905,Final maturation,Epigenetic by ecological interaction,4.366023312685208e-05
+4138890634,Final growth,Epigenetic by ecological interaction,-0.00018015420891115408
+4138890634,Final maturation,Epigenetic by ecological interaction,-9.744825432622672e-05
+4196087613,Final growth,Epigenetic by ecological interaction,1.3712334256954506e-07
+4196087613,Final maturation,Epigenetic by ecological interaction,-1.6226779232852984e-05
+4199470480,Final growth,Epigenetic by ecological interaction,-7.997302534568096e-05
+4199470480,Final maturation,Epigenetic by ecological interaction,-0.00015877421083931864
+80800960,Final growth,All factors vs. parent model,0.03609504303366484
+80800960,Final maturation,All factors vs. parent model,0.01091797748847445
+100510894,Final growth,All factors vs. parent model,0.03752814635384194
+100510894,Final maturation,All factors vs. parent model,0.012080961944635371
+314768764,Final growth,All factors vs. parent model,0.03745413605737258
+314768764,Final maturation,All factors vs. parent model,0.011994014179382395
+450040508,Final growth,All factors vs. parent model,0.04274081645250516
+450040508,Final maturation,All factors vs. parent model,0.010798576291850104
+569463617,Final growth,All factors vs. parent model,0.037103963968485365
+569463617,Final maturation,All factors vs. parent model,0.009190445865958075
+782339275,Final growth,All factors vs. parent model,0.03470322478556631
+782339275,Final maturation,All factors vs. parent model,0.00947667743135061
+894233062,Final growth,All factors vs. parent model,0.0381179666536996
+894233062,Final maturation,All factors vs. parent model,0.010359302650127522
+931541893,Final growth,All factors vs. parent model,0.035446651430492526
+931541893,Final maturation,All factors vs. parent model,0.010335148023995488
+1084277894,Final growth,All factors vs. parent model,0.038611996665961046
+1084277894,Final maturation,All factors vs. parent model,0.010652137067586831
+1303931549,Final growth,All factors vs. parent model,0.03555733988611953
+1303931549,Final maturation,All factors vs. parent model,0.009989451998612231
+1321465141,Final growth,All factors vs. parent model,0.037020458807252465
+1321465141,Final maturation,All factors vs. parent model,0.011997000552767423
+1374356435,Final growth,All factors vs. parent model,0.037274000088248216
+1374356435,Final maturation,All factors vs. parent model,0.0102979157699703
+1409070622,Final growth,All factors vs. parent model,0.0372804693054698
+1409070622,Final maturation,All factors vs. parent model,0.010313374968352496
+1520046350,Final growth,All factors vs. parent model,0.0399234613310665
+1520046350,Final maturation,All factors vs. parent model,0.01067527161509041
+1546849767,Final growth,All factors vs. parent model,0.038555997995466385
+1546849767,Final maturation,All factors vs. parent model,0.010748954314928394
+1629557018,Final growth,All factors vs. parent model,0.03821643322874069
+1629557018,Final maturation,All factors vs. parent model,0.011286522745968974
+1764644732,Final growth,All factors vs. parent model,0.04253611813649938
+1764644732,Final maturation,All factors vs. parent model,0.009890666525818936
+1777104085,Final growth,All factors vs. parent model,0.03596909947286908
+1777104085,Final maturation,All factors vs. parent model,0.010734974125704122
+1810376443,Final growth,All factors vs. parent model,0.03679609594730293
+1810376443,Final maturation,All factors vs. parent model,0.011034583536686737
+1822835596,Final growth,All factors vs. parent model,0.0375844371022267
+1822835596,Final maturation,All factors vs. parent model,0.010311753496256681
+1869706679,Final growth,All factors vs. parent model,0.037789446321339515
+1869706679,Final maturation,All factors vs. parent model,0.011430292900771799
+1912314212,Final growth,All factors vs. parent model,0.03695321950707775
+1912314212,Final maturation,All factors vs. parent model,0.010143936375422324
+2071072251,Final growth,All factors vs. parent model,0.03617435503666011
+2071072251,Final maturation,All factors vs. parent model,0.009309800358779152
+2092068893,Final growth,All factors vs. parent model,0.03385538583715775
+2092068893,Final maturation,All factors vs. parent model,0.011222754711254446
+2194936376,Final growth,All factors vs. parent model,0.03799672416050315
+2194936376,Final maturation,All factors vs. parent model,0.0102143270075441
+2280292157,Final growth,All factors vs. parent model,0.03609578853263817
+2280292157,Final maturation,All factors vs. parent model,0.009218434049755975
+2314004021,Final growth,All factors vs. parent model,0.04351180194720339
+2314004021,Final maturation,All factors vs. parent model,0.010004835148399893
+2387760192,Final growth,All factors vs. parent model,0.03599802577385702
+2387760192,Final maturation,All factors vs. parent model,0.010036258856802927
+2533343751,Final growth,All factors vs. parent model,0.0385658118944231
+2533343751,Final maturation,All factors vs. parent model,0.011979900059065018
+2622610538,Final growth,All factors vs. parent model,0.039089852377432344
+2622610538,Final maturation,All factors vs. parent model,0.01257416287487323
+2648958486,Final growth,All factors vs. parent model,0.03605894909780827
+2648958486,Final maturation,All factors vs. parent model,0.011545123863588302
+2764567751,Final growth,All factors vs. parent model,0.03601300345703318
+2764567751,Final maturation,All factors vs. parent model,0.010451340827062228
+2824910830,Final growth,All factors vs. parent model,0.03637310878780342
+2824910830,Final maturation,All factors vs. parent model,0.010441678880982908
+2907365256,Final growth,All factors vs. parent model,0.0378366394013705
+2907365256,Final maturation,All factors vs. parent model,0.011649971305689455
+2993279251,Final growth,All factors vs. parent model,0.034626011311111426
+2993279251,Final maturation,All factors vs. parent model,0.011665943309387417
+3041095915,Final growth,All factors vs. parent model,0.03771380369210964
+3041095915,Final maturation,All factors vs. parent model,0.01040099176452658
+3202873664,Final growth,All factors vs. parent model,0.036903181421055975
+3202873664,Final maturation,All factors vs. parent model,0.009229980817122563
+3418553824,Final growth,All factors vs. parent model,0.03712133742140322
+3418553824,Final maturation,All factors vs. parent model,0.009339929552384718
+3435495198,Final growth,All factors vs. parent model,0.039254900875467014
+3435495198,Final maturation,All factors vs. parent model,0.011722457753955418
+3437220839,Final growth,All factors vs. parent model,0.03639508631244537
+3437220839,Final maturation,All factors vs. parent model,0.00917804581409365
+3664632161,Final growth,All factors vs. parent model,0.03383037867980476
+3664632161,Final maturation,All factors vs. parent model,0.00880684446350366
+3744429302,Final growth,All factors vs. parent model,0.04049865651997475
+3744429302,Final maturation,All factors vs. parent model,0.011352260369921985
+3822573171,Final growth,All factors vs. parent model,0.039167962520178956
+3822573171,Final maturation,All factors vs. parent model,0.009850922180536514
+3879597869,Final growth,All factors vs. parent model,0.038479902159136437
+3879597869,Final maturation,All factors vs. parent model,0.010015927085884169
+3922665659,Final growth,All factors vs. parent model,0.03918630922114541
+3922665659,Final maturation,All factors vs. parent model,0.010256929534181114
+4013852645,Final growth,All factors vs. parent model,0.03821017676078586
+4013852645,Final maturation,All factors vs. parent model,0.010023065434665579
+4072152905,Final growth,All factors vs. parent model,0.03799485743082265
+4072152905,Final maturation,All factors vs. parent model,0.011676284188196884
+4138890634,Final growth,All factors vs. parent model,0.03806479020057796
+4138890634,Final maturation,All factors vs. parent model,0.011472262545840772
+4196087613,Final growth,All factors vs. parent model,0.03864605528863474
+4196087613,Final maturation,All factors vs. parent model,0.010249099414650353
+4199470480,Final growth,All factors vs. parent model,0.036699975404768326
+4199470480,Final maturation,All factors vs. parent model,0.009650872347590322
